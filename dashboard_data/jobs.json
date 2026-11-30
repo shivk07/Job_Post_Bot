@@ -13,7 +13,7 @@
       "machine learning"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-11-29T22:51:10Z",
+    "last_seen": "2026-11-30T03:50:53Z",
     "is_new": false
   },
   {
@@ -30,7 +30,7 @@
       "machine learning"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-11-29T22:51:10Z",
+    "last_seen": "2026-11-30T03:50:53Z",
     "is_new": false
   },
   {
@@ -47,7 +47,7 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-11-29T22:51:10Z",
+    "last_seen": "2026-11-30T03:50:53Z",
     "is_new": false
   },
   {
@@ -64,7 +64,7 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-11-29T22:51:10Z",
+    "last_seen": "2026-11-30T03:50:53Z",
     "is_new": false
   },
   {
@@ -81,7 +81,7 @@
       "machine learning"
     ],
     "first_seen": "2026-09-08T21:22:44Z",
-    "last_seen": "2026-11-29T22:51:10Z",
+    "last_seen": "2026-11-30T03:50:53Z",
     "is_new": false
   },
   {
@@ -98,7 +98,7 @@
       "machine learning"
     ],
     "first_seen": "2026-09-17T15:01:38Z",
-    "last_seen": "2026-11-29T22:51:10Z",
+    "last_seen": "2026-11-30T03:50:53Z",
     "is_new": false
   },
   {
@@ -115,7 +115,7 @@
       "machine learning"
     ],
     "first_seen": "2026-10-13T17:42:11Z",
-    "last_seen": "2026-11-29T22:51:10Z",
+    "last_seen": "2026-11-30T03:50:53Z",
     "is_new": false
   },
   {
@@ -133,7 +133,7 @@
       "data"
     ],
     "first_seen": "2026-10-14T22:27:48Z",
-    "last_seen": "2026-11-29T22:51:10Z",
+    "last_seen": "2026-11-30T03:50:53Z",
     "is_new": false
   },
   {
@@ -150,7 +150,7 @@
       "data"
     ],
     "first_seen": "2026-09-28T15:56:31Z",
-    "last_seen": "2026-11-29T22:51:10Z",
+    "last_seen": "2026-11-30T03:50:53Z",
     "is_new": false
   },
   {
@@ -167,7 +167,7 @@
       "data"
     ],
     "first_seen": "2026-09-28T15:56:31Z",
-    "last_seen": "2026-11-29T22:51:10Z",
+    "last_seen": "2026-11-30T03:50:53Z",
     "is_new": false
   },
   {
@@ -185,7 +185,7 @@
       "data"
     ],
     "first_seen": "2026-10-09T10:52:50Z",
-    "last_seen": "2026-11-29T22:51:10Z",
+    "last_seen": "2026-11-30T03:50:53Z",
     "is_new": false
   },
   {
@@ -202,7 +202,250 @@
       "analyst"
     ],
     "first_seen": "2026-10-23T19:19:58Z",
-    "last_seen": "2026-11-29T22:51:10Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||02310-0013511415-usen||https://www.roberthalf.com/us/en/job/st-paul-mn/data-engineer/02310-0013511415-usen",
+    "title": "Data Engineer",
+    "company": "Robert Half",
+    "location": "St Paul, MN",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/st-paul-mn/data-engineer/02310-0013511415-usen",
+    "external_id": "02310-0013511415-usen",
+    "matched_keywords": [
+      "data engineer",
+      "data"
+    ],
+    "first_seen": "2026-10-12T22:35:03Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||02300-0013538071-usen||https://www.roberthalf.com/us/en/job/winthrop-mn/desktop-support-analyst/02300-0013538071-usen",
+    "title": "Desktop Support Analyst",
+    "company": "Robert Half",
+    "location": "Winthrop, MN",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/winthrop-mn/desktop-support-analyst/02300-0013538071-usen",
+    "external_id": "02300-0013538071-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-11-26T20:29:55Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001240049000||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240049000",
+    "title": "Data Analyst – Advanced Analytics & AI (m/f/d)",
+    "company": "Advantest Careers",
+    "location": "Boeblingen, Germany",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240049000",
+    "external_id": "5001240049000",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-26T20:29:55Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||04837-0013522906-usen||https://www.roberthalf.com/us/en/job/torrance-ca/business-analyst-it-l3/04837-0013522906-usen",
+    "title": "Business Analyst IT L3",
+    "company": "Robert Half",
+    "location": "Torrance, CA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/torrance-ca/business-analyst-it-l3/04837-0013522906-usen",
+    "external_id": "04837-0013522906-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-10-24T00:47:35Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||00410-0013543232-usen||https://www.roberthalf.com/us/en/job/san-francisco-ca/financial-analyst-iv/00410-0013543232-usen",
+    "title": "Financial Analyst: IV",
+    "company": "Robert Half",
+    "location": "San Francisco, CA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/san-francisco-ca/financial-analyst-iv/00410-0013543232-usen",
+    "external_id": "00410-0013543232-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-11-27T20:51:19Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||04838-0013545479-usen||https://www.roberthalf.com/us/en/job/torrance-ca/data-analyst-126ana002/04838-0013545479-usen",
+    "title": "Data Analyst 1/26/ANA002",
+    "company": "Robert Half",
+    "location": "Torrance, CA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/torrance-ca/data-analyst-126ana002/04838-0013545479-usen",
+    "external_id": "04838-0013545479-usen",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-29T16:31:48Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "workday||SCAN Careers||JR3382||https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
+    "title": "Configuration Analyst II",
+    "company": "SCAN Careers",
+    "location": "2 Locations",
+    "department": "",
+    "source_name": "SCAN Careers",
+    "source_type": "workday",
+    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
+    "external_id": "JR3382",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-09-27T20:26:04Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||00610-0013450676-usen||https://www.roberthalf.com/us/en/job/englewood-co/tax-analyst-consumer-use-tax/00610-0013450676-usen",
+    "title": "Tax Analyst, Consumer Use Tax",
+    "company": "Robert Half",
+    "location": "Englewood, CO",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/englewood-co/tax-analyst-consumer-use-tax/00610-0013450676-usen",
+    "external_id": "00610-0013450676-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-10-23T22:20:09Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||00610-0013465039-usen||https://www.roberthalf.com/us/en/job/englewood-co/transaction-tax-analyst/00610-0013465039-usen",
+    "title": "Transaction Tax Analyst",
+    "company": "Robert Half",
+    "location": "Englewood, CO",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/englewood-co/transaction-tax-analyst/00610-0013465039-usen",
+    "external_id": "00610-0013465039-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-11-29T22:51:10Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "kpmg||KPMG US Careers||93226104378008262||https://www.kpmguscareers.com/jobdetail/?jobId=139384",
+    "title": "Analyst II - Performance Hub",
+    "company": "KPMG US Careers",
+    "location": "Orlando, FL",
+    "department": "Advisory",
+    "source_name": "KPMG US Careers",
+    "source_type": "kpmg",
+    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139384",
+    "external_id": "93226104378008262",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-10-15T23:53:58Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "kpmg||KPMG US Careers||110063768553038534||https://www.kpmguscareers.com/jobdetail/?jobId=139697",
+    "title": "Associate, Federal Data Analyst",
+    "company": "KPMG US Careers",
+    "location": "McLean, VA",
+    "department": "Advisory",
+    "source_name": "KPMG US Careers",
+    "source_type": "kpmg",
+    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139697",
+    "external_id": "110063768553038534",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-10-30T00:18:31Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "kpmg||KPMG US Careers||94395620483048134||https://www.kpmguscareers.com/jobdetail/?jobId=139724",
+    "title": "Databricks Sales Executive (Federal sector)",
+    "company": "KPMG US Careers",
+    "location": "Atlanta, GA; Austin, TX; Baltimore, MD; Boston, MA; Charlotte, NC; Chicago, IL; Dallas, TX; Denver, CO; Houston, TX; Los Angeles, CA; McLean, VA; Minneapolis, MN; Morristown, NJ; Philadelphia, PA; San Francisco, CA; Stamford, CT; Tampa, FL; Washington, DC",
+    "department": "Advisory",
+    "source_name": "KPMG US Careers",
+    "source_type": "kpmg",
+    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139724",
+    "external_id": "94395620483048134",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-11-03T02:40:18Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "kpmg||KPMG US Careers||132924588831974086||https://www.kpmguscareers.com/jobdetail/?jobId=140006",
+    "title": "AMD, Global Databricks Alliance",
+    "company": "KPMG US Careers",
+    "location": "New Orleans, LA; New York, NY; Oklahoma City, OK; Omaha, NE; Orlando, FL; Philadelphia, PA; Phoenix, AZ; Pittsburgh, PA; Portland, OR; Providence, RI; Raleigh, NC; Richmond, VA; Rochester, NY; Sacramento, CA; Salt Lake City, UT; San Antonio, TX; San Diego, CA; San Francisco, CA; San Juan, PR; Santa Clara, CA; Seattle, WA; Shreveport, LA; St Louis, MO; Stamford, CT; Tallahassee, FL; Tampa, FL; Tempe, AZ; Virginia Beach, VA; Washington, DC; Winston-Salem, NC",
+    "department": "Business Support Services",
+    "source_name": "KPMG US Careers",
+    "source_type": "kpmg",
+    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=140006",
+    "external_id": "132924588831974086",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-11-19T00:30:46Z",
+    "last_seen": "2026-11-30T03:50:53Z",
+    "is_new": false
+  },
+  {
+    "key": "kpmg||KPMG US Careers||138403489632920262||https://www.kpmguscareers.com/jobdetail/?jobId=140178",
+    "title": "Specialist, Federal Data Engineer",
+    "company": "KPMG US Careers",
+    "location": "McLean, VA",
+    "department": "Advisory",
+    "source_name": "KPMG US Careers",
+    "source_type": "kpmg",
+    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=140178",
+    "external_id": "138403489632920262",
+    "matched_keywords": [
+      "data engineer",
+      "data"
+    ],
+    "first_seen": "2026-11-21T08:48:03Z",
+    "last_seen": "2026-11-30T03:50:53Z",
     "is_new": false
   },
   {
@@ -656,93 +899,6 @@
     "is_new": false
   },
   {
-    "key": "roberthalf||Robert Half||02310-0013511415-usen||https://www.roberthalf.com/us/en/job/st-paul-mn/data-engineer/02310-0013511415-usen",
-    "title": "Data Engineer",
-    "company": "Robert Half",
-    "location": "St Paul, MN",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/st-paul-mn/data-engineer/02310-0013511415-usen",
-    "external_id": "02310-0013511415-usen",
-    "matched_keywords": [
-      "data engineer",
-      "data"
-    ],
-    "first_seen": "2026-10-12T22:35:03Z",
-    "last_seen": "2026-11-29T22:51:10Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||02300-0013538071-usen||https://www.roberthalf.com/us/en/job/winthrop-mn/desktop-support-analyst/02300-0013538071-usen",
-    "title": "Desktop Support Analyst",
-    "company": "Robert Half",
-    "location": "Winthrop, MN",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/winthrop-mn/desktop-support-analyst/02300-0013538071-usen",
-    "external_id": "02300-0013538071-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-11-26T20:29:55Z",
-    "last_seen": "2026-11-29T22:51:10Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001240049000||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240049000",
-    "title": "Data Analyst – Advanced Analytics & AI (m/f/d)",
-    "company": "Advantest Careers",
-    "location": "Boeblingen, Germany",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240049000",
-    "external_id": "5001240049000",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-26T20:29:55Z",
-    "last_seen": "2026-11-29T22:51:10Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||04837-0013522906-usen||https://www.roberthalf.com/us/en/job/torrance-ca/business-analyst-it-l3/04837-0013522906-usen",
-    "title": "Business Analyst IT L3",
-    "company": "Robert Half",
-    "location": "Torrance, CA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/torrance-ca/business-analyst-it-l3/04837-0013522906-usen",
-    "external_id": "04837-0013522906-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-10-24T00:47:35Z",
-    "last_seen": "2026-11-29T22:51:10Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||00410-0013543232-usen||https://www.roberthalf.com/us/en/job/san-francisco-ca/financial-analyst-iv/00410-0013543232-usen",
-    "title": "Financial Analyst: IV",
-    "company": "Robert Half",
-    "location": "San Francisco, CA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/san-francisco-ca/financial-analyst-iv/00410-0013543232-usen",
-    "external_id": "00410-0013543232-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-11-27T20:51:19Z",
-    "last_seen": "2026-11-29T22:51:10Z",
-    "is_new": false
-  },
-  {
     "key": "governmentjobs||GovernmentJobs US||5548125||https://www.governmentjobs.com/jobs/5548125-0/fraud-data-integrity-specialist-management-analyst-4",
     "title": "Fraud & Data Integrity Specialist (Management Analyst 4)",
     "company": "GovernmentJobs US",
@@ -759,75 +915,6 @@
     "first_seen": "2026-11-14T02:27:54Z",
     "last_seen": "2026-11-29T22:51:10Z",
     "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||04838-0013545479-usen||https://www.roberthalf.com/us/en/job/torrance-ca/data-analyst-126ana002/04838-0013545479-usen",
-    "title": "Data Analyst 1/26/ANA002",
-    "company": "Robert Half",
-    "location": "Torrance, CA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/torrance-ca/data-analyst-126ana002/04838-0013545479-usen",
-    "external_id": "04838-0013545479-usen",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-29T16:31:48Z",
-    "last_seen": "2026-11-29T22:51:10Z",
-    "is_new": false
-  },
-  {
-    "key": "workday||SCAN Careers||JR3382||https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
-    "title": "Configuration Analyst II",
-    "company": "SCAN Careers",
-    "location": "2 Locations",
-    "department": "",
-    "source_name": "SCAN Careers",
-    "source_type": "workday",
-    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
-    "external_id": "JR3382",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-09-27T20:26:04Z",
-    "last_seen": "2026-11-29T22:51:10Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||00610-0013450676-usen||https://www.roberthalf.com/us/en/job/englewood-co/tax-analyst-consumer-use-tax/00610-0013450676-usen",
-    "title": "Tax Analyst, Consumer Use Tax",
-    "company": "Robert Half",
-    "location": "Englewood, CO",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/englewood-co/tax-analyst-consumer-use-tax/00610-0013450676-usen",
-    "external_id": "00610-0013450676-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-10-23T22:20:09Z",
-    "last_seen": "2026-11-29T22:51:10Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||00610-0013465039-usen||https://www.roberthalf.com/us/en/job/englewood-co/transaction-tax-analyst/00610-0013465039-usen",
-    "title": "Transaction Tax Analyst",
-    "company": "Robert Half",
-    "location": "Englewood, CO",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/englewood-co/transaction-tax-analyst/00610-0013465039-usen",
-    "external_id": "00610-0013465039-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-11-29T22:51:10Z",
-    "last_seen": "2026-11-29T22:51:10Z",
-    "is_new": true
   },
   {
     "key": "roberthalf||Robert Half||02310-0013546581-usen||https://www.roberthalf.com/us/en/job/minneapolis-mn/security-automation-analyst-xsoar/02310-0013546581-usen",
@@ -950,93 +1037,6 @@
       "data"
     ],
     "first_seen": "2026-11-27T03:04:50Z",
-    "last_seen": "2026-11-29T16:31:48Z",
-    "is_new": false
-  },
-  {
-    "key": "kpmg||KPMG US Careers||93226104378008262||https://www.kpmguscareers.com/jobdetail/?jobId=139384",
-    "title": "Analyst II - Performance Hub",
-    "company": "KPMG US Careers",
-    "location": "Orlando, FL",
-    "department": "Advisory",
-    "source_name": "KPMG US Careers",
-    "source_type": "kpmg",
-    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139384",
-    "external_id": "93226104378008262",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-10-15T23:53:58Z",
-    "last_seen": "2026-11-29T16:31:48Z",
-    "is_new": false
-  },
-  {
-    "key": "kpmg||KPMG US Careers||110063768553038534||https://www.kpmguscareers.com/jobdetail/?jobId=139697",
-    "title": "Associate, Federal Data Analyst",
-    "company": "KPMG US Careers",
-    "location": "McLean, VA",
-    "department": "Advisory",
-    "source_name": "KPMG US Careers",
-    "source_type": "kpmg",
-    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139697",
-    "external_id": "110063768553038534",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-10-30T00:18:31Z",
-    "last_seen": "2026-11-29T16:31:48Z",
-    "is_new": false
-  },
-  {
-    "key": "kpmg||KPMG US Careers||94395620483048134||https://www.kpmguscareers.com/jobdetail/?jobId=139724",
-    "title": "Databricks Sales Executive (Federal sector)",
-    "company": "KPMG US Careers",
-    "location": "Atlanta, GA; Austin, TX; Baltimore, MD; Boston, MA; Charlotte, NC; Chicago, IL; Dallas, TX; Denver, CO; Houston, TX; Los Angeles, CA; McLean, VA; Minneapolis, MN; Morristown, NJ; Philadelphia, PA; San Francisco, CA; Stamford, CT; Tampa, FL; Washington, DC",
-    "department": "Advisory",
-    "source_name": "KPMG US Careers",
-    "source_type": "kpmg",
-    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139724",
-    "external_id": "94395620483048134",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-11-03T02:40:18Z",
-    "last_seen": "2026-11-29T16:31:48Z",
-    "is_new": false
-  },
-  {
-    "key": "kpmg||KPMG US Careers||132924588831974086||https://www.kpmguscareers.com/jobdetail/?jobId=140006",
-    "title": "AMD, Global Databricks Alliance",
-    "company": "KPMG US Careers",
-    "location": "New Orleans, LA; New York, NY; Oklahoma City, OK; Omaha, NE; Orlando, FL; Philadelphia, PA; Phoenix, AZ; Pittsburgh, PA; Portland, OR; Providence, RI; Raleigh, NC; Richmond, VA; Rochester, NY; Sacramento, CA; Salt Lake City, UT; San Antonio, TX; San Diego, CA; San Francisco, CA; San Juan, PR; Santa Clara, CA; Seattle, WA; Shreveport, LA; St Louis, MO; Stamford, CT; Tallahassee, FL; Tampa, FL; Tempe, AZ; Virginia Beach, VA; Washington, DC; Winston-Salem, NC",
-    "department": "Business Support Services",
-    "source_name": "KPMG US Careers",
-    "source_type": "kpmg",
-    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=140006",
-    "external_id": "132924588831974086",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-11-19T00:30:46Z",
-    "last_seen": "2026-11-29T16:31:48Z",
-    "is_new": false
-  },
-  {
-    "key": "kpmg||KPMG US Careers||138403489632920262||https://www.kpmguscareers.com/jobdetail/?jobId=140178",
-    "title": "Specialist, Federal Data Engineer",
-    "company": "KPMG US Careers",
-    "location": "McLean, VA",
-    "department": "Advisory",
-    "source_name": "KPMG US Careers",
-    "source_type": "kpmg",
-    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=140178",
-    "external_id": "138403489632920262",
-    "matched_keywords": [
-      "data engineer",
-      "data"
-    ],
-    "first_seen": "2026-11-21T08:48:03Z",
     "last_seen": "2026-11-29T16:31:48Z",
     "is_new": false
   },
@@ -22730,110 +22730,6 @@
     ],
     "first_seen": "2026-08-26T10:48:58Z",
     "last_seen": "2026-09-01T07:43:11Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5450461||https://www.governmentjobs.com/jobs/5450461-0/research-data-analyst-iii",
-    "title": "Research/Data Analyst III",
-    "company": "GovernmentJobs US",
-    "location": "25 - HINDS COUNTY, MS",
-    "department": "State of Mississippi",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5450461-0/research-data-analyst-iii",
-    "external_id": "5450461",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-08-18T18:51:48Z",
-    "last_seen": "2026-09-01T02:04:47Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5463278||https://www.governmentjobs.com/jobs/5463278-0/data-analyst-justice-services-division",
-    "title": "Data Analyst – Justice Services Division",
-    "company": "GovernmentJobs US",
-    "location": "Colorado Springs, CO",
-    "department": "El Paso County (CO)",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5463278-0/data-analyst-justice-services-division",
-    "external_id": "5463278",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-08-28T16:54:13Z",
-    "last_seen": "2026-09-01T02:04:47Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||03770-0013466726-usen||https://www.roberthalf.com/us/en/job/reading-pa/financial-analyst/03770-0013466726-usen",
-    "title": "Financial Analyst",
-    "company": "Robert Half",
-    "location": "Reading, PA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/reading-pa/financial-analyst/03770-0013466726-usen",
-    "external_id": "03770-0013466726-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-08-20T08:51:21Z",
-    "last_seen": "2026-09-01T02:04:47Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||02970-9504387008-usen||https://www.roberthalf.com/us/en/job/white-plains-ny/financial-analyst/02970-9504387008-usen",
-    "title": "Financial Analyst",
-    "company": "Robert Half",
-    "location": "White Plains, NY",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/white-plains-ny/financial-analyst/02970-9504387008-usen",
-    "external_id": "02970-9504387008-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-08-31T20:07:04Z",
-    "last_seen": "2026-09-01T02:04:47Z",
-    "is_new": false
-  },
-  {
-    "key": "phenom_embedded||Skechers Data Search||JR131672||https://skechers.wd5.myworkdayjobs.com/One-career-site/job/Manhattan-Beach-CA/Business-Systems-Analyst---PXM-Platform_JR131672",
-    "title": "Business Systems Analyst - PXM Platform",
-    "company": "Skechers Data Search",
-    "location": "Manhattan Beach, California, United States of America",
-    "department": "Corporate",
-    "source_name": "Skechers Data Search",
-    "source_type": "phenom_embedded",
-    "url": "https://skechers.wd5.myworkdayjobs.com/One-career-site/job/Manhattan-Beach-CA/Business-Systems-Analyst---PXM-Platform_JR131672",
-    "external_id": "JR131672",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-08-14T23:11:31Z",
-    "last_seen": "2026-08-31T23:46:58Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||01500-0013497769-usen||https://www.roberthalf.com/us/en/job/des-moines-ia/java-developer-programmer-analyst-direct-hire-fte/01500-0013497769-usen",
-    "title": "JAVA Developer Programmer Analyst - DIRECT HIRE FTE",
-    "company": "Robert Half",
-    "location": "Des Moines, IA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/des-moines-ia/java-developer-programmer-analyst-direct-hire-fte/01500-0013497769-usen",
-    "external_id": "01500-0013497769-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-08-31T00:52:53Z",
-    "last_seen": "2026-08-31T23:46:58Z",
     "is_new": false
   }
 ]
