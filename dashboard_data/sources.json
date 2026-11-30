@@ -5,8 +5,8 @@
     "status": "healthy",
     "jobs_fetched": 5,
     "jobs_matched": 0,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 54,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 145,
     "error": null
   },
   {
@@ -15,19 +15,19 @@
     "status": "warning",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 401,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 492,
     "error": null
   },
   {
     "name": "SCAN Careers",
     "type": "workday",
-    "status": "healthy",
-    "jobs_fetched": 40,
-    "jobs_matched": 1,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 1065,
-    "error": null
+    "status": "failed",
+    "jobs_fetched": 0,
+    "jobs_matched": 0,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 776,
+    "error": "429 Client Error: Too Many Requests for url: https://scanhealthplan.wd108.myworkdayjobs.com/wday/cxs/scanhealthplan/scancareers/jobs"
   },
   {
     "name": "Santander Careers",
@@ -35,8 +35,8 @@
     "status": "failed",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 515,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 409,
     "error": "429 Client Error: Too Many Requests for url: https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs"
   },
   {
@@ -45,8 +45,8 @@
     "status": "healthy",
     "jobs_fetched": 16,
     "jobs_matched": 0,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 137,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 213,
     "error": null
   },
   {
@@ -55,19 +55,19 @@
     "status": "healthy",
     "jobs_fetched": 7,
     "jobs_matched": 0,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 57,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 71,
     "error": null
   },
   {
     "name": "Petco Careers",
     "type": "workday",
-    "status": "failed",
-    "jobs_fetched": 0,
+    "status": "healthy",
+    "jobs_fetched": 40,
     "jobs_matched": 0,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 40,
-    "error": "429 Client Error: Too Many Requests for url: https://petco.wd504.myworkdayjobs.com/wday/cxs/petco/External/jobs"
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 1591,
+    "error": null
   },
   {
     "name": "Intel Careers",
@@ -75,8 +75,8 @@
     "status": "failed",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 41,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 132,
     "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   {
@@ -85,8 +85,8 @@
     "status": "failed",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 57,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 78,
     "error": "429 Client Error: Too Many Requests for url: https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs"
   },
   {
@@ -95,8 +95,8 @@
     "status": "failed",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 531,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 361,
     "error": "429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs"
   },
   {
@@ -105,8 +105,8 @@
     "status": "healthy",
     "jobs_fetched": 11,
     "jobs_matched": 0,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 55,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 44,
     "error": null
   },
   {
@@ -115,28 +115,28 @@
     "status": "healthy",
     "jobs_fetched": 127,
     "jobs_matched": 8,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 288,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 203,
     "error": null
   },
   {
     "name": "GovernmentJobs US",
     "type": "governmentjobs",
-    "status": "warning",
-    "jobs_fetched": 0,
-    "jobs_matched": 0,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 30011,
+    "status": "healthy",
+    "jobs_fetched": 30,
+    "jobs_matched": 25,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 37868,
     "error": null
   },
   {
     "name": "Robert Half",
     "type": "roberthalf",
     "status": "healthy",
-    "jobs_fetched": 123,
-    "jobs_matched": 7,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 14522,
+    "jobs_fetched": 115,
+    "jobs_matched": 10,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 14700,
     "error": null
   },
   {
@@ -144,9 +144,9 @@
     "type": "adp",
     "status": "healthy",
     "jobs_fetched": 317,
-    "jobs_matched": 5,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 3282,
+    "jobs_matched": 6,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 4705,
     "error": null
   },
   {
@@ -155,8 +155,8 @@
     "status": "healthy",
     "jobs_fetched": 180,
     "jobs_matched": 5,
-    "last_scan": "2026-11-30T03:50:53Z",
-    "duration_ms": 12311,
+    "last_scan": "2026-11-30T14:42:17Z",
+    "duration_ms": 13044,
     "error": null
   }
 ]
