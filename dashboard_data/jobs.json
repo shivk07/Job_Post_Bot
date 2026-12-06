@@ -13,7 +13,7 @@
       "machine learning"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T00:20:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
     "is_new": false
   },
   {
@@ -30,7 +30,7 @@
       "machine learning"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T00:20:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
     "is_new": false
   },
   {
@@ -47,7 +47,7 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T00:20:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
     "is_new": false
   },
   {
@@ -64,7 +64,7 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T00:20:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
     "is_new": false
   },
   {
@@ -81,7 +81,7 @@
       "machine learning"
     ],
     "first_seen": "2026-09-08T21:22:44Z",
-    "last_seen": "2026-12-06T00:20:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
     "is_new": false
   },
   {
@@ -98,7 +98,7 @@
       "machine learning"
     ],
     "first_seen": "2026-09-17T15:01:38Z",
-    "last_seen": "2026-12-06T00:20:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
     "is_new": false
   },
   {
@@ -115,7 +115,7 @@
       "machine learning"
     ],
     "first_seen": "2026-10-13T17:42:11Z",
-    "last_seen": "2026-12-06T00:20:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
     "is_new": false
   },
   {
@@ -133,7 +133,7 @@
       "data"
     ],
     "first_seen": "2026-10-14T22:27:48Z",
-    "last_seen": "2026-12-06T00:20:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
     "is_new": false
   },
   {
@@ -150,7 +150,7 @@
       "data"
     ],
     "first_seen": "2026-11-03T02:40:18Z",
-    "last_seen": "2026-12-06T00:20:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
     "is_new": false
   },
   {
@@ -167,7 +167,7 @@
       "data"
     ],
     "first_seen": "2026-11-19T00:30:46Z",
-    "last_seen": "2026-12-06T00:20:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
     "is_new": false
   },
   {
@@ -185,7 +185,7 @@
       "data"
     ],
     "first_seen": "2026-11-21T08:48:03Z",
-    "last_seen": "2026-12-06T00:20:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
     "is_new": false
   },
   {
@@ -202,7 +202,594 @@
       "machine learning"
     ],
     "first_seen": "2026-12-01T05:09:46Z",
-    "last_seen": "2026-12-06T00:20:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "kpmg||KPMG US Careers||87163356191826630||https://www.kpmguscareers.com/jobdetail/?jobId=140408",
+    "title": "Associate, Federal Data Analyst",
+    "company": "KPMG US Careers",
+    "location": "McLean, VA; Washington, DC",
+    "department": "Advisory",
+    "source_name": "KPMG US Careers",
+    "source_type": "kpmg",
+    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=140408",
+    "external_id": "87163356191826630",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-04T10:01:55Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||00412-9504436570-usen||https://www.roberthalf.com/us/en/job/menlo-park-ca/accounting-analyst-for-thriving-investment-management-firm/00412-9504436570-usen",
+    "title": "Accounting Analyst for Thriving Investment Management Firm!",
+    "company": "Robert Half",
+    "location": "Menlo Park, CA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/menlo-park-ca/accounting-analyst-for-thriving-investment-management-firm/00412-9504436570-usen",
+    "external_id": "00412-9504436570-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-05T01:29:10Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "kpmg||KPMG US Careers||140674800409289414||https://www.kpmguscareers.com/jobdetail/?jobId=136357",
+    "title": "Associate - Global Trade - Data Analytics",
+    "company": "KPMG US Careers",
+    "location": "Atlanta, GA; Boston, MA; Charlotte, NC; Chicago, IL; Dallas, TX; Detroit, MI; Houston, TX; Los Angeles, CA; McLean, VA; Miami, FL; New York, NY; Philadelphia, PA; San Francisco, CA",
+    "department": "Tax",
+    "source_name": "KPMG US Careers",
+    "source_type": "kpmg",
+    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=136357",
+    "external_id": "140674800409289414",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-12-05T01:29:10Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "workday||SCAN Careers||JR3382||https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
+    "title": "Configuration Analyst II",
+    "company": "SCAN Careers",
+    "location": "2 Locations",
+    "department": "",
+    "source_name": "SCAN Careers",
+    "source_type": "workday",
+    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
+    "external_id": "JR3382",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-09-27T20:26:04Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "workday||SCAN Careers||JR3925||https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Home-Office---California/HRIS-Analyst--Workday_JR3925",
+    "title": "HRIS Analyst, Workday",
+    "company": "SCAN Careers",
+    "location": "Home Office - California",
+    "department": "",
+    "source_name": "SCAN Careers",
+    "source_type": "workday",
+    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Home-Office---California/HRIS-Analyst--Workday_JR3925",
+    "external_id": "JR3925",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-05T09:34:03Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||00610-0013493524-usen||https://www.roberthalf.com/us/en/job/denver-co/financial-analyst/00610-0013493524-usen",
+    "title": "Financial Analyst",
+    "company": "Robert Half",
+    "location": "Denver, CO",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/denver-co/financial-analyst/00610-0013493524-usen",
+    "external_id": "00610-0013493524-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-05T09:34:03Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||01200-0013548265-usen||https://www.roberthalf.com/us/en/job/honolulu-hi/cre-accounting-analyst/01200-0013548265-usen",
+    "title": "CRE Accounting Analyst",
+    "company": "Robert Half",
+    "location": "Honolulu, HI",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/honolulu-hi/cre-accounting-analyst/01200-0013548265-usen",
+    "external_id": "01200-0013548265-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-05T09:34:03Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||04720-9504436598-usen||https://www.roberthalf.com/us/en/job/san-ramon-ca/aml-investigations-analyst/04720-9504436598-usen",
+    "title": "AML Investigations Analyst",
+    "company": "Robert Half",
+    "location": "San Ramon, CA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/san-ramon-ca/aml-investigations-analyst/04720-9504436598-usen",
+    "external_id": "04720-9504436598-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||04730-0013553186-usen||https://www.roberthalf.com/us/en/job/san-ramon-ca/amlkyc-analyst/04730-0013553186-usen",
+    "title": "AML/KYC Analyst",
+    "company": "Robert Half",
+    "location": "San Ramon, CA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/san-ramon-ca/amlkyc-analyst/04730-0013553186-usen",
+    "external_id": "04730-0013553186-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5422019||https://www.governmentjobs.com/jobs/5422019-0/data-reporting-query-analyst",
+    "title": "Data Reporting & Query Analyst",
+    "company": "GovernmentJobs US",
+    "location": "Main Campus - Philadelphia, PA",
+    "department": "Community College of Philadelphia",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5422019-0/data-reporting-query-analyst",
+    "external_id": "5422019",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-08-07T01:13:02Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5453248||https://www.governmentjobs.com/jobs/5453248-0/data-analyst-principal",
+    "title": "Data Analyst, Principal",
+    "company": "GovernmentJobs US",
+    "location": "Atlanta, GA 30303",
+    "department": "Atlanta Regional Commission (ARC)",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5453248-0/data-analyst-principal",
+    "external_id": "5453248",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-08-19T13:52:10Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5195097||https://www.governmentjobs.com/jobs/5195097-0/data-analyst-medicaid-fraud-springfield-26-03",
+    "title": "Data Analyst, Medicaid Fraud, Springfield, 26-03",
+    "company": "GovernmentJobs US",
+    "location": "Springfield, IL",
+    "department": "Illinois Attorney General (IL)",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5195097-0/data-analyst-medicaid-fraud-springfield-26-03",
+    "external_id": "5195097",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-08-07T01:13:02Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5195206||https://www.governmentjobs.com/jobs/5195206-0/data-analyst-medicaid-fraud-oakbrook-26-01",
+    "title": "Data Analyst, Medicaid Fraud, Oakbrook, 26-01",
+    "company": "GovernmentJobs US",
+    "location": "Oakbrook, IL",
+    "department": "Illinois Attorney General (IL)",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5195206-0/data-analyst-medicaid-fraud-oakbrook-26-01",
+    "external_id": "5195206",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-08-07T01:13:02Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5547807||https://www.governmentjobs.com/jobs/5547807-0/data-analyst-dpw-grounds-admin",
+    "title": "Data Analyst - DPW Grounds - Admin",
+    "company": "GovernmentJobs US",
+    "location": "City County Building, IN",
+    "department": "City of Indianapolis and Marion County",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5547807-0/data-analyst-dpw-grounds-admin",
+    "external_id": "5547807",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-12T21:14:10Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5553945||https://www.governmentjobs.com/jobs/5553945-0/data-analyst-justice-services-division",
+    "title": "Data Analyst – Justice Services Division",
+    "company": "GovernmentJobs US",
+    "location": "Colorado Springs, CO",
+    "department": "El Paso County (CO)",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5553945-0/data-analyst-justice-services-division",
+    "external_id": "5553945",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-18T18:20:31Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5556258||https://www.governmentjobs.com/jobs/5556258-0/data-analyst",
+    "title": "Data Analyst",
+    "company": "GovernmentJobs US",
+    "location": "Indianapolis, IN",
+    "department": "Office of the Indiana Attorney General",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5556258-0/data-analyst",
+    "external_id": "5556258",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-19T23:16:34Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5527560||https://www.governmentjobs.com/jobs/5527560-0/departmental-analyst-e-quality-assurance-data-analyst",
+    "title": "Departmental Analyst-E, Quality Assurance Data Analyst",
+    "company": "GovernmentJobs US",
+    "location": "Lansing, MI",
+    "department": "State of Michigan",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5527560-0/departmental-analyst-e-quality-assurance-data-analyst",
+    "external_id": "5527560",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-04T17:35:34Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5554756||https://www.governmentjobs.com/jobs/5554756-0/data-analyst",
+    "title": "Data Analyst",
+    "company": "GovernmentJobs US",
+    "location": "TX 78207, TX",
+    "department": "City of San Antonio",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5554756-0/data-analyst",
+    "external_id": "5554756",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-20T20:41:27Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||4543639||https://www.governmentjobs.com/jobs/4543639-0/automated-metering-infrastructure-ami-data-analyst-i-class-code-3457",
+    "title": "AUTOMATED METERING INFRASTRUCTURE (AMI) DATA ANALYST I (CLASS CODE 3457)",
+    "company": "GovernmentJobs US",
+    "location": "New Orleans, LA",
+    "department": "City of New Orleans",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/4543639-0/automated-metering-infrastructure-ami-data-analyst-i-class-code-3457",
+    "external_id": "4543639",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-08-07T01:13:02Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5559409||https://www.governmentjobs.com/jobs/5559409-0/records-and-data-analyst-2026-02830",
+    "title": "Records and Data Analyst 2026-02830",
+    "company": "GovernmentJobs US",
+    "location": "Cheyenne, WY",
+    "department": "State of Wyoming",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5559409-0/records-and-data-analyst-2026-02830",
+    "external_id": "5559409",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-25T01:33:46Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5561777||https://www.governmentjobs.com/jobs/5561777-0/data-analyst",
+    "title": "Data Analyst",
+    "company": "GovernmentJobs US",
+    "location": "78207, TX",
+    "department": "City of San Antonio",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5561777-0/data-analyst",
+    "external_id": "5561777",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-01T05:09:46Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5564192||https://www.governmentjobs.com/jobs/5564192-0/data-analyst-remote-from-anywhere-in-co",
+    "title": "Data Analyst (Remote from anywhere in CO)",
+    "company": "GovernmentJobs US",
+    "location": "Statewide, CO",
+    "department": "State of Colorado",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5564192-0/data-analyst-remote-from-anywhere-in-co",
+    "external_id": "5564192",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-01T05:09:46Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5563149||https://www.governmentjobs.com/jobs/5563149-0/financial-data-analyst",
+    "title": "Financial/ Data Analyst",
+    "company": "GovernmentJobs US",
+    "location": "8001  - Administrative Services",
+    "department": "City of Cleveland",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5563149-0/financial-data-analyst",
+    "external_id": "5563149",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-01T05:09:46Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||154146||https://www.governmentjobs.com/jobs/154146-1/snowflake-data-engineer-data-warehouse-programmer-analyst",
+    "title": "Snowflake Data Engineer (Data Warehouse Programmer-Analyst)",
+    "company": "GovernmentJobs US",
+    "location": "Orange, CA",
+    "department": "CalOptima",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/154146-1/snowflake-data-engineer-data-warehouse-programmer-analyst",
+    "external_id": "154146",
+    "matched_keywords": [
+      "data engineer",
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-01T23:44:56Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5566181||https://www.governmentjobs.com/jobs/5566181-0/administrative-specialist-iii-data-analyst-adult-education",
+    "title": "Administrative Specialist III/Data Analyst-Adult Education",
+    "company": "GovernmentJobs US",
+    "location": "Adult Education-Camden, AR",
+    "department": "Southern Arkansas University Tech",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5566181-0/administrative-specialist-iii-data-analyst-adult-education",
+    "external_id": "5566181",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-02T18:31:31Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5388193||https://www.governmentjobs.com/jobs/5388193-0/institutional-research-strategic-data-analyst",
+    "title": "Institutional Research Strategic Data Analyst",
+    "company": "GovernmentJobs US",
+    "location": "Zanesville Campus, OH",
+    "department": "Zane State College",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5388193-0/institutional-research-strategic-data-analyst",
+    "external_id": "5388193",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-08-07T01:13:02Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5561348||https://www.governmentjobs.com/jobs/5561348-0/workforce-data-analyst-columbia",
+    "title": "Workforce Data Analyst - Columbia",
+    "company": "GovernmentJobs US",
+    "location": "Richland County, SC",
+    "department": "State of South Carolina",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5561348-0/workforce-data-analyst-columbia",
+    "external_id": "5561348",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-03T19:55:32Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5567253||https://www.governmentjobs.com/jobs/5567253-0/data-analyst-resource-center-grant-funded",
+    "title": "Data Analyst (Resource Center) - Grant Funded",
+    "company": "GovernmentJobs US",
+    "location": "Hampton, VA",
+    "department": "City of Hampton",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5567253-0/data-analyst-resource-center-grant-funded",
+    "external_id": "5567253",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-04T18:57:35Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5195111||https://www.governmentjobs.com/jobs/5195111-0/data-analyst-medicaid-fraud-belleville-26-02",
+    "title": "Data Analyst, Medicaid Fraud, Belleville, 26-02",
+    "company": "GovernmentJobs US",
+    "location": "Belleville, IL",
+    "department": "Illinois Attorney General (IL)",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5195111-0/data-analyst-medicaid-fraud-belleville-26-02",
+    "external_id": "5195111",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-08-07T01:13:02Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5546819||https://www.governmentjobs.com/jobs/5546819-0/data-reporting-analyst-special-project-worker",
+    "title": "Data Reporting Analyst (Special Project Worker)",
+    "company": "GovernmentJobs US",
+    "location": "Austin, TX",
+    "department": "Travis County",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5546819-0/data-reporting-analyst-special-project-worker",
+    "external_id": "5546819",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-10T23:38:45Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5545958||https://www.governmentjobs.com/jobs/5545958-0/hcbs-data-analyst-2026-02711",
+    "title": "HCBS Data Analyst 2026-02711",
+    "company": "GovernmentJobs US",
+    "location": "Cheyenne, WY",
+    "department": "State of Wyoming",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5545958-0/hcbs-data-analyst-2026-02711",
+    "external_id": "5545958",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-10T23:38:45Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5554381||https://www.governmentjobs.com/jobs/5554381-0/ft-financial-aid-data-analyst",
+    "title": "FT Financial Aid Data Analyst",
+    "company": "GovernmentJobs US",
+    "location": "Sierra Vista Campus, AZ",
+    "department": "Cochise College",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5554381-0/ft-financial-aid-data-analyst",
+    "external_id": "5554381",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-19T00:30:46Z",
+    "last_seen": "2026-12-06T07:54:55Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5568059||https://www.governmentjobs.com/jobs/5568059-0/dotd-program-specialist-5-data-analyst",
+    "title": "DOTD Program Specialist 5 - Data Analyst",
+    "company": "GovernmentJobs US",
+    "location": "Baton Rouge, LA",
+    "department": "State of Louisiana",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5568059-0/dotd-program-specialist-5-data-analyst",
+    "external_id": "5568059",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-03T19:55:32Z",
+    "last_seen": "2026-12-06T07:54:55Z",
     "is_new": false
   },
   {
@@ -327,24 +914,6 @@
     "is_new": false
   },
   {
-    "key": "kpmg||KPMG US Careers||87163356191826630||https://www.kpmguscareers.com/jobdetail/?jobId=140408",
-    "title": "Associate, Federal Data Analyst",
-    "company": "KPMG US Careers",
-    "location": "McLean, VA; Washington, DC",
-    "department": "Advisory",
-    "source_name": "KPMG US Careers",
-    "source_type": "kpmg",
-    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=140408",
-    "external_id": "87163356191826630",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-04T10:01:55Z",
-    "last_seen": "2026-12-06T00:20:59Z",
-    "is_new": false
-  },
-  {
     "key": "roberthalf||Robert Half||00400-9504436549-usen||https://www.roberthalf.com/us/en/job/san-diego-ca/data-entry-clerk/00400-9504436549-usen",
     "title": "Data Entry Clerk",
     "company": "Robert Half",
@@ -362,304 +931,6 @@
     "is_new": false
   },
   {
-    "key": "roberthalf||Robert Half||00412-9504436570-usen||https://www.roberthalf.com/us/en/job/menlo-park-ca/accounting-analyst-for-thriving-investment-management-firm/00412-9504436570-usen",
-    "title": "Accounting Analyst for Thriving Investment Management Firm!",
-    "company": "Robert Half",
-    "location": "Menlo Park, CA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/menlo-park-ca/accounting-analyst-for-thriving-investment-management-firm/00412-9504436570-usen",
-    "external_id": "00412-9504436570-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-12-05T01:29:10Z",
-    "last_seen": "2026-12-06T00:20:59Z",
-    "is_new": false
-  },
-  {
-    "key": "kpmg||KPMG US Careers||140674800409289414||https://www.kpmguscareers.com/jobdetail/?jobId=136357",
-    "title": "Associate - Global Trade - Data Analytics",
-    "company": "KPMG US Careers",
-    "location": "Atlanta, GA; Boston, MA; Charlotte, NC; Chicago, IL; Dallas, TX; Detroit, MI; Houston, TX; Los Angeles, CA; McLean, VA; Miami, FL; New York, NY; Philadelphia, PA; San Francisco, CA",
-    "department": "Tax",
-    "source_name": "KPMG US Careers",
-    "source_type": "kpmg",
-    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=136357",
-    "external_id": "140674800409289414",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-12-05T01:29:10Z",
-    "last_seen": "2026-12-06T00:20:59Z",
-    "is_new": false
-  },
-  {
-    "key": "workday||SCAN Careers||JR3382||https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
-    "title": "Configuration Analyst II",
-    "company": "SCAN Careers",
-    "location": "2 Locations",
-    "department": "",
-    "source_name": "SCAN Careers",
-    "source_type": "workday",
-    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
-    "external_id": "JR3382",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-09-27T20:26:04Z",
-    "last_seen": "2026-12-06T00:20:59Z",
-    "is_new": false
-  },
-  {
-    "key": "workday||SCAN Careers||JR3925||https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Home-Office---California/HRIS-Analyst--Workday_JR3925",
-    "title": "HRIS Analyst, Workday",
-    "company": "SCAN Careers",
-    "location": "Home Office - California",
-    "department": "",
-    "source_name": "SCAN Careers",
-    "source_type": "workday",
-    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Home-Office---California/HRIS-Analyst--Workday_JR3925",
-    "external_id": "JR3925",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-12-05T09:34:03Z",
-    "last_seen": "2026-12-06T00:20:59Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||00610-0013493524-usen||https://www.roberthalf.com/us/en/job/denver-co/financial-analyst/00610-0013493524-usen",
-    "title": "Financial Analyst",
-    "company": "Robert Half",
-    "location": "Denver, CO",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/denver-co/financial-analyst/00610-0013493524-usen",
-    "external_id": "00610-0013493524-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-12-05T09:34:03Z",
-    "last_seen": "2026-12-06T00:20:59Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||01200-0013548265-usen||https://www.roberthalf.com/us/en/job/honolulu-hi/cre-accounting-analyst/01200-0013548265-usen",
-    "title": "CRE Accounting Analyst",
-    "company": "Robert Half",
-    "location": "Honolulu, HI",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/honolulu-hi/cre-accounting-analyst/01200-0013548265-usen",
-    "external_id": "01200-0013548265-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-12-05T09:34:03Z",
-    "last_seen": "2026-12-06T00:20:59Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||04720-9504436598-usen||https://www.roberthalf.com/us/en/job/san-ramon-ca/aml-investigations-analyst/04720-9504436598-usen",
-    "title": "AML Investigations Analyst",
-    "company": "Robert Half",
-    "location": "San Ramon, CA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/san-ramon-ca/aml-investigations-analyst/04720-9504436598-usen",
-    "external_id": "04720-9504436598-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-12-05T18:21:59Z",
-    "last_seen": "2026-12-06T00:20:59Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||04730-0013553186-usen||https://www.roberthalf.com/us/en/job/san-ramon-ca/amlkyc-analyst/04730-0013553186-usen",
-    "title": "AML/KYC Analyst",
-    "company": "Robert Half",
-    "location": "San Ramon, CA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/san-ramon-ca/amlkyc-analyst/04730-0013553186-usen",
-    "external_id": "04730-0013553186-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-12-05T18:21:59Z",
-    "last_seen": "2026-12-06T00:20:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5422019||https://www.governmentjobs.com/jobs/5422019-0/data-reporting-query-analyst",
-    "title": "Data Reporting & Query Analyst",
-    "company": "GovernmentJobs US",
-    "location": "Main Campus - Philadelphia, PA",
-    "department": "Community College of Philadelphia",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5422019-0/data-reporting-query-analyst",
-    "external_id": "5422019",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5453248||https://www.governmentjobs.com/jobs/5453248-0/data-analyst-principal",
-    "title": "Data Analyst, Principal",
-    "company": "GovernmentJobs US",
-    "location": "Atlanta, GA 30303",
-    "department": "Atlanta Regional Commission (ARC)",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5453248-0/data-analyst-principal",
-    "external_id": "5453248",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-08-19T13:52:10Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5195097||https://www.governmentjobs.com/jobs/5195097-0/data-analyst-medicaid-fraud-springfield-26-03",
-    "title": "Data Analyst, Medicaid Fraud, Springfield, 26-03",
-    "company": "GovernmentJobs US",
-    "location": "Springfield, IL",
-    "department": "Illinois Attorney General (IL)",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5195097-0/data-analyst-medicaid-fraud-springfield-26-03",
-    "external_id": "5195097",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5195206||https://www.governmentjobs.com/jobs/5195206-0/data-analyst-medicaid-fraud-oakbrook-26-01",
-    "title": "Data Analyst, Medicaid Fraud, Oakbrook, 26-01",
-    "company": "GovernmentJobs US",
-    "location": "Oakbrook, IL",
-    "department": "Illinois Attorney General (IL)",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5195206-0/data-analyst-medicaid-fraud-oakbrook-26-01",
-    "external_id": "5195206",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5547807||https://www.governmentjobs.com/jobs/5547807-0/data-analyst-dpw-grounds-admin",
-    "title": "Data Analyst - DPW Grounds - Admin",
-    "company": "GovernmentJobs US",
-    "location": "City County Building, IN",
-    "department": "City of Indianapolis and Marion County",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5547807-0/data-analyst-dpw-grounds-admin",
-    "external_id": "5547807",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-12T21:14:10Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5553945||https://www.governmentjobs.com/jobs/5553945-0/data-analyst-justice-services-division",
-    "title": "Data Analyst – Justice Services Division",
-    "company": "GovernmentJobs US",
-    "location": "Colorado Springs, CO",
-    "department": "El Paso County (CO)",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5553945-0/data-analyst-justice-services-division",
-    "external_id": "5553945",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-18T18:20:31Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5556258||https://www.governmentjobs.com/jobs/5556258-0/data-analyst",
-    "title": "Data Analyst",
-    "company": "GovernmentJobs US",
-    "location": "Indianapolis, IN",
-    "department": "Office of the Indiana Attorney General",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5556258-0/data-analyst",
-    "external_id": "5556258",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-19T23:16:34Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5527560||https://www.governmentjobs.com/jobs/5527560-0/departmental-analyst-e-quality-assurance-data-analyst",
-    "title": "Departmental Analyst-E, Quality Assurance Data Analyst",
-    "company": "GovernmentJobs US",
-    "location": "Lansing, MI",
-    "department": "State of Michigan",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5527560-0/departmental-analyst-e-quality-assurance-data-analyst",
-    "external_id": "5527560",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-04T17:35:34Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5554756||https://www.governmentjobs.com/jobs/5554756-0/data-analyst",
-    "title": "Data Analyst",
-    "company": "GovernmentJobs US",
-    "location": "TX 78207, TX",
-    "department": "City of San Antonio",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5554756-0/data-analyst",
-    "external_id": "5554756",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-20T20:41:27Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
     "key": "governmentjobs||GovernmentJobs US||4775405||https://www.governmentjobs.com/jobs/4775405-0/predictive-data-analyst-emergency-appointment-homelessness",
     "title": "PREDICTIVE DATA ANALYST / EMERGENCY APPOINTMENT HOMELESSNESS",
     "company": "GovernmentJobs US",
@@ -674,223 +945,6 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||4543639||https://www.governmentjobs.com/jobs/4543639-0/automated-metering-infrastructure-ami-data-analyst-i-class-code-3457",
-    "title": "AUTOMATED METERING INFRASTRUCTURE (AMI) DATA ANALYST I (CLASS CODE 3457)",
-    "company": "GovernmentJobs US",
-    "location": "New Orleans, LA",
-    "department": "City of New Orleans",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/4543639-0/automated-metering-infrastructure-ami-data-analyst-i-class-code-3457",
-    "external_id": "4543639",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5559409||https://www.governmentjobs.com/jobs/5559409-0/records-and-data-analyst-2026-02830",
-    "title": "Records and Data Analyst 2026-02830",
-    "company": "GovernmentJobs US",
-    "location": "Cheyenne, WY",
-    "department": "State of Wyoming",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5559409-0/records-and-data-analyst-2026-02830",
-    "external_id": "5559409",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-25T01:33:46Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5561777||https://www.governmentjobs.com/jobs/5561777-0/data-analyst",
-    "title": "Data Analyst",
-    "company": "GovernmentJobs US",
-    "location": "78207, TX",
-    "department": "City of San Antonio",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5561777-0/data-analyst",
-    "external_id": "5561777",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-01T05:09:46Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5564192||https://www.governmentjobs.com/jobs/5564192-0/data-analyst-remote-from-anywhere-in-co",
-    "title": "Data Analyst (Remote from anywhere in CO)",
-    "company": "GovernmentJobs US",
-    "location": "Statewide, CO",
-    "department": "State of Colorado",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5564192-0/data-analyst-remote-from-anywhere-in-co",
-    "external_id": "5564192",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-01T05:09:46Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5563149||https://www.governmentjobs.com/jobs/5563149-0/financial-data-analyst",
-    "title": "Financial/ Data Analyst",
-    "company": "GovernmentJobs US",
-    "location": "8001  - Administrative Services",
-    "department": "City of Cleveland",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5563149-0/financial-data-analyst",
-    "external_id": "5563149",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-01T05:09:46Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||154146||https://www.governmentjobs.com/jobs/154146-1/snowflake-data-engineer-data-warehouse-programmer-analyst",
-    "title": "Snowflake Data Engineer (Data Warehouse Programmer-Analyst)",
-    "company": "GovernmentJobs US",
-    "location": "Orange, CA",
-    "department": "CalOptima",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/154146-1/snowflake-data-engineer-data-warehouse-programmer-analyst",
-    "external_id": "154146",
-    "matched_keywords": [
-      "data engineer",
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-01T23:44:56Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5566181||https://www.governmentjobs.com/jobs/5566181-0/administrative-specialist-iii-data-analyst-adult-education",
-    "title": "Administrative Specialist III/Data Analyst-Adult Education",
-    "company": "GovernmentJobs US",
-    "location": "Adult Education-Camden, AR",
-    "department": "Southern Arkansas University Tech",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5566181-0/administrative-specialist-iii-data-analyst-adult-education",
-    "external_id": "5566181",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-02T18:31:31Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5388193||https://www.governmentjobs.com/jobs/5388193-0/institutional-research-strategic-data-analyst",
-    "title": "Institutional Research Strategic Data Analyst",
-    "company": "GovernmentJobs US",
-    "location": "Zanesville Campus, OH",
-    "department": "Zane State College",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5388193-0/institutional-research-strategic-data-analyst",
-    "external_id": "5388193",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5561348||https://www.governmentjobs.com/jobs/5561348-0/workforce-data-analyst-columbia",
-    "title": "Workforce Data Analyst - Columbia",
-    "company": "GovernmentJobs US",
-    "location": "Richland County, SC",
-    "department": "State of South Carolina",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5561348-0/workforce-data-analyst-columbia",
-    "external_id": "5561348",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-03T19:55:32Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5567253||https://www.governmentjobs.com/jobs/5567253-0/data-analyst-resource-center-grant-funded",
-    "title": "Data Analyst (Resource Center) - Grant Funded",
-    "company": "GovernmentJobs US",
-    "location": "Hampton, VA",
-    "department": "City of Hampton",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5567253-0/data-analyst-resource-center-grant-funded",
-    "external_id": "5567253",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-04T18:57:35Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5195111||https://www.governmentjobs.com/jobs/5195111-0/data-analyst-medicaid-fraud-belleville-26-02",
-    "title": "Data Analyst, Medicaid Fraud, Belleville, 26-02",
-    "company": "GovernmentJobs US",
-    "location": "Belleville, IL",
-    "department": "Illinois Attorney General (IL)",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5195111-0/data-analyst-medicaid-fraud-belleville-26-02",
-    "external_id": "5195111",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5546819||https://www.governmentjobs.com/jobs/5546819-0/data-reporting-analyst-special-project-worker",
-    "title": "Data Reporting Analyst (Special Project Worker)",
-    "company": "GovernmentJobs US",
-    "location": "Austin, TX",
-    "department": "Travis County",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5546819-0/data-reporting-analyst-special-project-worker",
-    "external_id": "5546819",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-10T23:38:45Z",
     "last_seen": "2026-12-05T18:21:59Z",
     "is_new": false
   },
@@ -1136,60 +1190,6 @@
     "first_seen": "2026-12-05T18:21:59Z",
     "last_seen": "2026-12-05T18:21:59Z",
     "is_new": true
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5545958||https://www.governmentjobs.com/jobs/5545958-0/hcbs-data-analyst-2026-02711",
-    "title": "HCBS Data Analyst 2026-02711",
-    "company": "GovernmentJobs US",
-    "location": "Cheyenne, WY",
-    "department": "State of Wyoming",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5545958-0/hcbs-data-analyst-2026-02711",
-    "external_id": "5545958",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-10T23:38:45Z",
-    "last_seen": "2026-12-05T09:34:03Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5554381||https://www.governmentjobs.com/jobs/5554381-0/ft-financial-aid-data-analyst",
-    "title": "FT Financial Aid Data Analyst",
-    "company": "GovernmentJobs US",
-    "location": "Sierra Vista Campus, AZ",
-    "department": "Cochise College",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5554381-0/ft-financial-aid-data-analyst",
-    "external_id": "5554381",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-19T00:30:46Z",
-    "last_seen": "2026-12-05T09:34:03Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5568059||https://www.governmentjobs.com/jobs/5568059-0/dotd-program-specialist-5-data-analyst",
-    "title": "DOTD Program Specialist 5 - Data Analyst",
-    "company": "GovernmentJobs US",
-    "location": "Baton Rouge, LA",
-    "department": "State of Louisiana",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5568059-0/dotd-program-specialist-5-data-analyst",
-    "external_id": "5568059",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-03T19:55:32Z",
-    "last_seen": "2026-12-05T09:34:03Z",
-    "is_new": false
   },
   {
     "key": "roberthalf||Robert Half||00930-0013553376-usen||https://www.roberthalf.com/us/en/job/atlanta-ga/data-entry-clerk/00930-0013553376-usen",
