@@ -13,7 +13,7 @@
       "machine learning"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T00:20:59Z",
     "is_new": false
   },
   {
@@ -30,7 +30,7 @@
       "machine learning"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T00:20:59Z",
     "is_new": false
   },
   {
@@ -47,7 +47,7 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T00:20:59Z",
     "is_new": false
   },
   {
@@ -64,7 +64,7 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T00:20:59Z",
     "is_new": false
   },
   {
@@ -81,7 +81,7 @@
       "machine learning"
     ],
     "first_seen": "2026-09-08T21:22:44Z",
-    "last_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T00:20:59Z",
     "is_new": false
   },
   {
@@ -98,7 +98,7 @@
       "machine learning"
     ],
     "first_seen": "2026-09-17T15:01:38Z",
-    "last_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T00:20:59Z",
     "is_new": false
   },
   {
@@ -115,7 +115,7 @@
       "machine learning"
     ],
     "first_seen": "2026-10-13T17:42:11Z",
-    "last_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T00:20:59Z",
     "is_new": false
   },
   {
@@ -133,7 +133,7 @@
       "data"
     ],
     "first_seen": "2026-10-14T22:27:48Z",
-    "last_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T00:20:59Z",
     "is_new": false
   },
   {
@@ -150,7 +150,7 @@
       "data"
     ],
     "first_seen": "2026-11-03T02:40:18Z",
-    "last_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T00:20:59Z",
     "is_new": false
   },
   {
@@ -167,7 +167,7 @@
       "data"
     ],
     "first_seen": "2026-11-19T00:30:46Z",
-    "last_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T00:20:59Z",
     "is_new": false
   },
   {
@@ -185,7 +185,316 @@
       "data"
     ],
     "first_seen": "2026-11-21T08:48:03Z",
-    "last_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "ashby||Whatnot Careers||32a844d2-331b-4300-a7b9-fb247d4a3e01||https://jobs.ashbyhq.com/whatnot/32a844d2-331b-4300-a7b9-fb247d4a3e01",
+    "title": "Machine Learning Engineer, Applied AI",
+    "company": "Whatnot Careers",
+    "location": "New York, NY",
+    "department": "Engineering",
+    "source_name": "Whatnot Careers",
+    "source_type": "ashby",
+    "url": "https://jobs.ashbyhq.com/whatnot/32a844d2-331b-4300-a7b9-fb247d4a3e01",
+    "external_id": "32a844d2-331b-4300-a7b9-fb247d4a3e01",
+    "matched_keywords": [
+      "machine learning"
+    ],
+    "first_seen": "2026-12-01T05:09:46Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001227837306||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837306",
+    "title": "Software Engineer Java – IDE, Infrastructure and Data",
+    "company": "Advantest Careers",
+    "location": "India",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837306",
+    "external_id": "5001227837306",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-09-28T15:56:31Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001227837500||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837500",
+    "title": "Software Engineer Java – IDE, Infrastructure and Data",
+    "company": "Advantest Careers",
+    "location": "India",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837500",
+    "external_id": "5001227837500",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-09-28T15:56:31Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001220947200||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001220947200",
+    "title": "Global Data Analyst (m/f/d)",
+    "company": "Advantest Careers",
+    "location": "Boeblingen, Germany",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001220947200",
+    "external_id": "5001220947200",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-10-09T10:52:50Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001228833100||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001228833100",
+    "title": "Planning Analyst Intern",
+    "company": "Advantest Careers",
+    "location": "Texas, United States",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001228833100",
+    "external_id": "5001228833100",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-10-23T19:19:58Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001240049000||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240049000",
+    "title": "Data Analyst – Advanced Analytics & AI (m/f/d)",
+    "company": "Advantest Careers",
+    "location": "Boeblingen, Germany",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240049000",
+    "external_id": "5001240049000",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-26T20:29:55Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001233531100||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001233531100",
+    "title": "Data Platform Architect",
+    "company": "Advantest Careers",
+    "location": "Shanghai, China",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001233531100",
+    "external_id": "5001233531100",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-11-30T14:42:17Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001240723006||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240723006",
+    "title": "Compliance Data & System Support Intern",
+    "company": "Advantest Careers",
+    "location": "San Jose, California, United States",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240723006",
+    "external_id": "5001240723006",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-12-02T18:31:31Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "kpmg||KPMG US Careers||87163356191826630||https://www.kpmguscareers.com/jobdetail/?jobId=140408",
+    "title": "Associate, Federal Data Analyst",
+    "company": "KPMG US Careers",
+    "location": "McLean, VA; Washington, DC",
+    "department": "Advisory",
+    "source_name": "KPMG US Careers",
+    "source_type": "kpmg",
+    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=140408",
+    "external_id": "87163356191826630",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-04T10:01:55Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||00400-9504436549-usen||https://www.roberthalf.com/us/en/job/san-diego-ca/data-entry-clerk/00400-9504436549-usen",
+    "title": "Data Entry Clerk",
+    "company": "Robert Half",
+    "location": "San Diego, CA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/san-diego-ca/data-entry-clerk/00400-9504436549-usen",
+    "external_id": "00400-9504436549-usen",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-12-05T01:29:10Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||00412-9504436570-usen||https://www.roberthalf.com/us/en/job/menlo-park-ca/accounting-analyst-for-thriving-investment-management-firm/00412-9504436570-usen",
+    "title": "Accounting Analyst for Thriving Investment Management Firm!",
+    "company": "Robert Half",
+    "location": "Menlo Park, CA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/menlo-park-ca/accounting-analyst-for-thriving-investment-management-firm/00412-9504436570-usen",
+    "external_id": "00412-9504436570-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-05T01:29:10Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "kpmg||KPMG US Careers||140674800409289414||https://www.kpmguscareers.com/jobdetail/?jobId=136357",
+    "title": "Associate - Global Trade - Data Analytics",
+    "company": "KPMG US Careers",
+    "location": "Atlanta, GA; Boston, MA; Charlotte, NC; Chicago, IL; Dallas, TX; Detroit, MI; Houston, TX; Los Angeles, CA; McLean, VA; Miami, FL; New York, NY; Philadelphia, PA; San Francisco, CA",
+    "department": "Tax",
+    "source_name": "KPMG US Careers",
+    "source_type": "kpmg",
+    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=136357",
+    "external_id": "140674800409289414",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-12-05T01:29:10Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "workday||SCAN Careers||JR3382||https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
+    "title": "Configuration Analyst II",
+    "company": "SCAN Careers",
+    "location": "2 Locations",
+    "department": "",
+    "source_name": "SCAN Careers",
+    "source_type": "workday",
+    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
+    "external_id": "JR3382",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-09-27T20:26:04Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "workday||SCAN Careers||JR3925||https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Home-Office---California/HRIS-Analyst--Workday_JR3925",
+    "title": "HRIS Analyst, Workday",
+    "company": "SCAN Careers",
+    "location": "Home Office - California",
+    "department": "",
+    "source_name": "SCAN Careers",
+    "source_type": "workday",
+    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Home-Office---California/HRIS-Analyst--Workday_JR3925",
+    "external_id": "JR3925",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-05T09:34:03Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||00610-0013493524-usen||https://www.roberthalf.com/us/en/job/denver-co/financial-analyst/00610-0013493524-usen",
+    "title": "Financial Analyst",
+    "company": "Robert Half",
+    "location": "Denver, CO",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/denver-co/financial-analyst/00610-0013493524-usen",
+    "external_id": "00610-0013493524-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-05T09:34:03Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||01200-0013548265-usen||https://www.roberthalf.com/us/en/job/honolulu-hi/cre-accounting-analyst/01200-0013548265-usen",
+    "title": "CRE Accounting Analyst",
+    "company": "Robert Half",
+    "location": "Honolulu, HI",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/honolulu-hi/cre-accounting-analyst/01200-0013548265-usen",
+    "external_id": "01200-0013548265-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-05T09:34:03Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||04720-9504436598-usen||https://www.roberthalf.com/us/en/job/san-ramon-ca/aml-investigations-analyst/04720-9504436598-usen",
+    "title": "AML Investigations Analyst",
+    "company": "Robert Half",
+    "location": "San Ramon, CA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/san-ramon-ca/aml-investigations-analyst/04720-9504436598-usen",
+    "external_id": "04720-9504436598-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T00:20:59Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||04730-0013553186-usen||https://www.roberthalf.com/us/en/job/san-ramon-ca/amlkyc-analyst/04730-0013553186-usen",
+    "title": "AML/KYC Analyst",
+    "company": "Robert Half",
+    "location": "San Ramon, CA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/san-ramon-ca/amlkyc-analyst/04730-0013553186-usen",
+    "external_id": "04730-0013553186-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-05T18:21:59Z",
+    "last_seen": "2026-12-06T00:20:59Z",
     "is_new": false
   },
   {
@@ -405,23 +714,6 @@
     "is_new": false
   },
   {
-    "key": "ashby||Whatnot Careers||32a844d2-331b-4300-a7b9-fb247d4a3e01||https://jobs.ashbyhq.com/whatnot/32a844d2-331b-4300-a7b9-fb247d4a3e01",
-    "title": "Machine Learning Engineer, Applied AI",
-    "company": "Whatnot Careers",
-    "location": "New York, NY",
-    "department": "Engineering",
-    "source_name": "Whatnot Careers",
-    "source_type": "ashby",
-    "url": "https://jobs.ashbyhq.com/whatnot/32a844d2-331b-4300-a7b9-fb247d4a3e01",
-    "external_id": "32a844d2-331b-4300-a7b9-fb247d4a3e01",
-    "matched_keywords": [
-      "machine learning"
-    ],
-    "first_seen": "2026-12-01T05:09:46Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
     "key": "governmentjobs||GovernmentJobs US||5561777||https://www.governmentjobs.com/jobs/5561777-0/data-analyst",
     "title": "Data Analyst",
     "company": "GovernmentJobs US",
@@ -549,145 +841,6 @@
     "is_new": false
   },
   {
-    "key": "adp||Advantest Careers||5001227837306||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837306",
-    "title": "Software Engineer Java – IDE, Infrastructure and Data",
-    "company": "Advantest Careers",
-    "location": "India",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837306",
-    "external_id": "5001227837306",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-09-28T15:56:31Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001227837500||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837500",
-    "title": "Software Engineer Java – IDE, Infrastructure and Data",
-    "company": "Advantest Careers",
-    "location": "India",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837500",
-    "external_id": "5001227837500",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-09-28T15:56:31Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001220947200||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001220947200",
-    "title": "Global Data Analyst (m/f/d)",
-    "company": "Advantest Careers",
-    "location": "Boeblingen, Germany",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001220947200",
-    "external_id": "5001220947200",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-10-09T10:52:50Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001228833100||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001228833100",
-    "title": "Planning Analyst Intern",
-    "company": "Advantest Careers",
-    "location": "Texas, United States",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001228833100",
-    "external_id": "5001228833100",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-10-23T19:19:58Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001240049000||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240049000",
-    "title": "Data Analyst – Advanced Analytics & AI (m/f/d)",
-    "company": "Advantest Careers",
-    "location": "Boeblingen, Germany",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240049000",
-    "external_id": "5001240049000",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-26T20:29:55Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001233531100||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001233531100",
-    "title": "Data Platform Architect",
-    "company": "Advantest Careers",
-    "location": "Shanghai, China",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001233531100",
-    "external_id": "5001233531100",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-11-30T14:42:17Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001240723006||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240723006",
-    "title": "Compliance Data & System Support Intern",
-    "company": "Advantest Careers",
-    "location": "San Jose, California, United States",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240723006",
-    "external_id": "5001240723006",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-12-02T18:31:31Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "kpmg||KPMG US Careers||87163356191826630||https://www.kpmguscareers.com/jobdetail/?jobId=140408",
-    "title": "Associate, Federal Data Analyst",
-    "company": "KPMG US Careers",
-    "location": "McLean, VA; Washington, DC",
-    "department": "Advisory",
-    "source_name": "KPMG US Careers",
-    "source_type": "kpmg",
-    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=140408",
-    "external_id": "87163356191826630",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-04T10:01:55Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
     "key": "governmentjobs||GovernmentJobs US||5567253||https://www.governmentjobs.com/jobs/5567253-0/data-analyst-resource-center-grant-funded",
     "title": "Data Analyst (Resource Center) - Grant Funded",
     "company": "GovernmentJobs US",
@@ -738,125 +891,6 @@
       "data"
     ],
     "first_seen": "2026-11-10T23:38:45Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||00400-9504436549-usen||https://www.roberthalf.com/us/en/job/san-diego-ca/data-entry-clerk/00400-9504436549-usen",
-    "title": "Data Entry Clerk",
-    "company": "Robert Half",
-    "location": "San Diego, CA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/san-diego-ca/data-entry-clerk/00400-9504436549-usen",
-    "external_id": "00400-9504436549-usen",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-12-05T01:29:10Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||00412-9504436570-usen||https://www.roberthalf.com/us/en/job/menlo-park-ca/accounting-analyst-for-thriving-investment-management-firm/00412-9504436570-usen",
-    "title": "Accounting Analyst for Thriving Investment Management Firm!",
-    "company": "Robert Half",
-    "location": "Menlo Park, CA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/menlo-park-ca/accounting-analyst-for-thriving-investment-management-firm/00412-9504436570-usen",
-    "external_id": "00412-9504436570-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-12-05T01:29:10Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "kpmg||KPMG US Careers||140674800409289414||https://www.kpmguscareers.com/jobdetail/?jobId=136357",
-    "title": "Associate - Global Trade - Data Analytics",
-    "company": "KPMG US Careers",
-    "location": "Atlanta, GA; Boston, MA; Charlotte, NC; Chicago, IL; Dallas, TX; Detroit, MI; Houston, TX; Los Angeles, CA; McLean, VA; Miami, FL; New York, NY; Philadelphia, PA; San Francisco, CA",
-    "department": "Tax",
-    "source_name": "KPMG US Careers",
-    "source_type": "kpmg",
-    "url": "https://www.kpmguscareers.com/jobdetail/?jobId=136357",
-    "external_id": "140674800409289414",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-12-05T01:29:10Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "workday||SCAN Careers||JR3382||https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
-    "title": "Configuration Analyst II",
-    "company": "SCAN Careers",
-    "location": "2 Locations",
-    "department": "",
-    "source_name": "SCAN Careers",
-    "source_type": "workday",
-    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
-    "external_id": "JR3382",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-09-27T20:26:04Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "workday||SCAN Careers||JR3925||https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Home-Office---California/HRIS-Analyst--Workday_JR3925",
-    "title": "HRIS Analyst, Workday",
-    "company": "SCAN Careers",
-    "location": "Home Office - California",
-    "department": "",
-    "source_name": "SCAN Careers",
-    "source_type": "workday",
-    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Home-Office---California/HRIS-Analyst--Workday_JR3925",
-    "external_id": "JR3925",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-12-05T09:34:03Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||00610-0013493524-usen||https://www.roberthalf.com/us/en/job/denver-co/financial-analyst/00610-0013493524-usen",
-    "title": "Financial Analyst",
-    "company": "Robert Half",
-    "location": "Denver, CO",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/denver-co/financial-analyst/00610-0013493524-usen",
-    "external_id": "00610-0013493524-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-12-05T09:34:03Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||01200-0013548265-usen||https://www.roberthalf.com/us/en/job/honolulu-hi/cre-accounting-analyst/01200-0013548265-usen",
-    "title": "CRE Accounting Analyst",
-    "company": "Robert Half",
-    "location": "Honolulu, HI",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/honolulu-hi/cre-accounting-analyst/01200-0013548265-usen",
-    "external_id": "01200-0013548265-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-12-05T09:34:03Z",
     "last_seen": "2026-12-05T18:21:59Z",
     "is_new": false
   },
@@ -1098,40 +1132,6 @@
     "external_id": "5557919",
     "matched_keywords": [
       "data"
-    ],
-    "first_seen": "2026-12-05T18:21:59Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": true
-  },
-  {
-    "key": "roberthalf||Robert Half||04720-9504436598-usen||https://www.roberthalf.com/us/en/job/san-ramon-ca/aml-investigations-analyst/04720-9504436598-usen",
-    "title": "AML Investigations Analyst",
-    "company": "Robert Half",
-    "location": "San Ramon, CA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/san-ramon-ca/aml-investigations-analyst/04720-9504436598-usen",
-    "external_id": "04720-9504436598-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-12-05T18:21:59Z",
-    "last_seen": "2026-12-05T18:21:59Z",
-    "is_new": true
-  },
-  {
-    "key": "roberthalf||Robert Half||04730-0013553186-usen||https://www.roberthalf.com/us/en/job/san-ramon-ca/amlkyc-analyst/04730-0013553186-usen",
-    "title": "AML/KYC Analyst",
-    "company": "Robert Half",
-    "location": "San Ramon, CA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/san-ramon-ca/amlkyc-analyst/04730-0013553186-usen",
-    "external_id": "04730-0013553186-usen",
-    "matched_keywords": [
-      "analyst"
     ],
     "first_seen": "2026-12-05T18:21:59Z",
     "last_seen": "2026-12-05T18:21:59Z",
