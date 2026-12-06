@@ -13,7 +13,7 @@
       "machine learning"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -30,7 +30,7 @@
       "machine learning"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -47,7 +47,7 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -64,7 +64,7 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -81,7 +81,7 @@
       "machine learning"
     ],
     "first_seen": "2026-09-08T21:22:44Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -98,7 +98,7 @@
       "machine learning"
     ],
     "first_seen": "2026-09-17T15:01:38Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -115,7 +115,7 @@
       "machine learning"
     ],
     "first_seen": "2026-10-13T17:42:11Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -133,7 +133,7 @@
       "data"
     ],
     "first_seen": "2026-10-14T22:27:48Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -150,7 +150,7 @@
       "data"
     ],
     "first_seen": "2026-11-03T02:40:18Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -167,7 +167,7 @@
       "data"
     ],
     "first_seen": "2026-11-19T00:30:46Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -185,7 +185,7 @@
       "data"
     ],
     "first_seen": "2026-11-21T08:48:03Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -202,7 +202,7 @@
       "machine learning"
     ],
     "first_seen": "2026-12-01T05:09:46Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -220,7 +220,7 @@
       "data"
     ],
     "first_seen": "2026-12-04T10:01:55Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -237,7 +237,7 @@
       "analyst"
     ],
     "first_seen": "2026-12-05T01:29:10Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -254,7 +254,7 @@
       "data"
     ],
     "first_seen": "2026-12-05T01:29:10Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -271,7 +271,7 @@
       "analyst"
     ],
     "first_seen": "2026-09-27T20:26:04Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -288,7 +288,7 @@
       "analyst"
     ],
     "first_seen": "2026-12-05T09:34:03Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -305,24 +305,7 @@
       "analyst"
     ],
     "first_seen": "2026-12-05T09:34:03Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||01200-0013548265-usen||https://www.roberthalf.com/us/en/job/honolulu-hi/cre-accounting-analyst/01200-0013548265-usen",
-    "title": "CRE Accounting Analyst",
-    "company": "Robert Half",
-    "location": "Honolulu, HI",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/honolulu-hi/cre-accounting-analyst/01200-0013548265-usen",
-    "external_id": "01200-0013548265-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-12-05T09:34:03Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -339,7 +322,7 @@
       "analyst"
     ],
     "first_seen": "2026-12-05T18:21:59Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -356,7 +339,7 @@
       "analyst"
     ],
     "first_seen": "2026-12-05T18:21:59Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -374,7 +357,7 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -392,7 +375,7 @@
       "data"
     ],
     "first_seen": "2026-08-19T13:52:10Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -410,7 +393,7 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -428,7 +411,7 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -446,7 +429,7 @@
       "data"
     ],
     "first_seen": "2026-11-12T21:14:10Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -464,7 +447,7 @@
       "data"
     ],
     "first_seen": "2026-11-18T18:20:31Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -482,7 +465,7 @@
       "data"
     ],
     "first_seen": "2026-11-19T23:16:34Z",
-    "last_seen": "2026-12-06T16:41:36Z",
+    "last_seen": "2026-12-06T22:57:48Z",
     "is_new": false
   },
   {
@@ -500,6 +483,396 @@
       "data"
     ],
     "first_seen": "2026-11-04T17:35:34Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||4543639||https://www.governmentjobs.com/jobs/4543639-0/automated-metering-infrastructure-ami-data-analyst-i-class-code-3457",
+    "title": "AUTOMATED METERING INFRASTRUCTURE (AMI) DATA ANALYST I (CLASS CODE 3457)",
+    "company": "GovernmentJobs US",
+    "location": "New Orleans, LA",
+    "department": "City of New Orleans",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/4543639-0/automated-metering-infrastructure-ami-data-analyst-i-class-code-3457",
+    "external_id": "4543639",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-08-07T01:13:02Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5559409||https://www.governmentjobs.com/jobs/5559409-0/records-and-data-analyst-2026-02830",
+    "title": "Records and Data Analyst 2026-02830",
+    "company": "GovernmentJobs US",
+    "location": "Cheyenne, WY",
+    "department": "State of Wyoming",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5559409-0/records-and-data-analyst-2026-02830",
+    "external_id": "5559409",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-25T01:33:46Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5561777||https://www.governmentjobs.com/jobs/5561777-0/data-analyst",
+    "title": "Data Analyst",
+    "company": "GovernmentJobs US",
+    "location": "78207, TX",
+    "department": "City of San Antonio",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5561777-0/data-analyst",
+    "external_id": "5561777",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-01T05:09:46Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5564192||https://www.governmentjobs.com/jobs/5564192-0/data-analyst-remote-from-anywhere-in-co",
+    "title": "Data Analyst (Remote from anywhere in CO)",
+    "company": "GovernmentJobs US",
+    "location": "Statewide, CO",
+    "department": "State of Colorado",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5564192-0/data-analyst-remote-from-anywhere-in-co",
+    "external_id": "5564192",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-01T05:09:46Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5563149||https://www.governmentjobs.com/jobs/5563149-0/financial-data-analyst",
+    "title": "Financial/ Data Analyst",
+    "company": "GovernmentJobs US",
+    "location": "8001  - Administrative Services",
+    "department": "City of Cleveland",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5563149-0/financial-data-analyst",
+    "external_id": "5563149",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-01T05:09:46Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||154146||https://www.governmentjobs.com/jobs/154146-1/snowflake-data-engineer-data-warehouse-programmer-analyst",
+    "title": "Snowflake Data Engineer (Data Warehouse Programmer-Analyst)",
+    "company": "GovernmentJobs US",
+    "location": "Orange, CA",
+    "department": "CalOptima",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/154146-1/snowflake-data-engineer-data-warehouse-programmer-analyst",
+    "external_id": "154146",
+    "matched_keywords": [
+      "data engineer",
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-01T23:44:56Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5566181||https://www.governmentjobs.com/jobs/5566181-0/administrative-specialist-iii-data-analyst-adult-education",
+    "title": "Administrative Specialist III/Data Analyst-Adult Education",
+    "company": "GovernmentJobs US",
+    "location": "Adult Education-Camden, AR",
+    "department": "Southern Arkansas University Tech",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5566181-0/administrative-specialist-iii-data-analyst-adult-education",
+    "external_id": "5566181",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-02T18:31:31Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5561348||https://www.governmentjobs.com/jobs/5561348-0/workforce-data-analyst-columbia",
+    "title": "Workforce Data Analyst - Columbia",
+    "company": "GovernmentJobs US",
+    "location": "Richland County, SC",
+    "department": "State of South Carolina",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5561348-0/workforce-data-analyst-columbia",
+    "external_id": "5561348",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-03T19:55:32Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5567253||https://www.governmentjobs.com/jobs/5567253-0/data-analyst-resource-center-grant-funded",
+    "title": "Data Analyst (Resource Center) - Grant Funded",
+    "company": "GovernmentJobs US",
+    "location": "Hampton, VA",
+    "department": "City of Hampton",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5567253-0/data-analyst-resource-center-grant-funded",
+    "external_id": "5567253",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-12-04T18:57:35Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5195111||https://www.governmentjobs.com/jobs/5195111-0/data-analyst-medicaid-fraud-belleville-26-02",
+    "title": "Data Analyst, Medicaid Fraud, Belleville, 26-02",
+    "company": "GovernmentJobs US",
+    "location": "Belleville, IL",
+    "department": "Illinois Attorney General (IL)",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5195111-0/data-analyst-medicaid-fraud-belleville-26-02",
+    "external_id": "5195111",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-08-07T01:13:02Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5546819||https://www.governmentjobs.com/jobs/5546819-0/data-reporting-analyst-special-project-worker",
+    "title": "Data Reporting Analyst (Special Project Worker)",
+    "company": "GovernmentJobs US",
+    "location": "Austin, TX",
+    "department": "Travis County",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5546819-0/data-reporting-analyst-special-project-worker",
+    "external_id": "5546819",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-10T23:38:45Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001227837306||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837306",
+    "title": "Software Engineer Java – IDE, Infrastructure and Data",
+    "company": "Advantest Careers",
+    "location": "India",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837306",
+    "external_id": "5001227837306",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-09-28T15:56:31Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001227837500||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837500",
+    "title": "Software Engineer Java – IDE, Infrastructure and Data",
+    "company": "Advantest Careers",
+    "location": "India",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837500",
+    "external_id": "5001227837500",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-09-28T15:56:31Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001220947200||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001220947200",
+    "title": "Global Data Analyst (m/f/d)",
+    "company": "Advantest Careers",
+    "location": "Boeblingen, Germany",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001220947200",
+    "external_id": "5001220947200",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-10-09T10:52:50Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001228833100||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001228833100",
+    "title": "Planning Analyst Intern",
+    "company": "Advantest Careers",
+    "location": "Texas, United States",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001228833100",
+    "external_id": "5001228833100",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-10-23T19:19:58Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001240049000||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240049000",
+    "title": "Data Analyst – Advanced Analytics & AI (m/f/d)",
+    "company": "Advantest Careers",
+    "location": "Boeblingen, Germany",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240049000",
+    "external_id": "5001240049000",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-11-26T20:29:55Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001233531100||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001233531100",
+    "title": "Data Platform Architect",
+    "company": "Advantest Careers",
+    "location": "Shanghai, China",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001233531100",
+    "external_id": "5001233531100",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-11-30T14:42:17Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "adp||Advantest Careers||5001240723006||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240723006",
+    "title": "Compliance Data & System Support Intern",
+    "company": "Advantest Careers",
+    "location": "San Jose, California, United States",
+    "department": "",
+    "source_name": "Advantest Careers",
+    "source_type": "adp",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240723006",
+    "external_id": "5001240723006",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-12-02T18:31:31Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||00400-9504436549-usen||https://www.roberthalf.com/us/en/job/san-diego-ca/data-entry-clerk/00400-9504436549-usen",
+    "title": "Data Entry Clerk",
+    "company": "Robert Half",
+    "location": "San Diego, CA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/san-diego-ca/data-entry-clerk/00400-9504436549-usen",
+    "external_id": "00400-9504436549-usen",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2026-12-05T01:29:10Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||4775405||https://www.governmentjobs.com/jobs/4775405-0/predictive-data-analyst-emergency-appointment-homelessness",
+    "title": "PREDICTIVE DATA ANALYST / EMERGENCY APPOINTMENT HOMELESSNESS",
+    "company": "GovernmentJobs US",
+    "location": "Los Angeles County, CA",
+    "department": "County of Los Angeles",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/4775405-0/predictive-data-analyst-emergency-appointment-homelessness",
+    "external_id": "4775405",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-08-07T01:13:02Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "governmentjobs||GovernmentJobs US||5439786||https://www.governmentjobs.com/jobs/5439786-0/data-processing-analyst-continuous-9-21-26",
+    "title": "Data Processing Analyst (Continuous 9/21/26)",
+    "company": "GovernmentJobs US",
+    "location": "St. Thomas/ St. John, VI",
+    "department": "Government of the Virgin Islands",
+    "source_name": "GovernmentJobs US",
+    "source_type": "governmentjobs",
+    "url": "https://www.governmentjobs.com/jobs/5439786-0/data-processing-analyst-continuous-9-21-26",
+    "external_id": "5439786",
+    "matched_keywords": [
+      "analyst",
+      "data"
+    ],
+    "first_seen": "2026-09-21T22:43:17Z",
+    "last_seen": "2026-12-06T22:57:48Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||01200-0013548265-usen||https://www.roberthalf.com/us/en/job/honolulu-hi/cre-accounting-analyst/01200-0013548265-usen",
+    "title": "CRE Accounting Analyst",
+    "company": "Robert Half",
+    "location": "Honolulu, HI",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/honolulu-hi/cre-accounting-analyst/01200-0013548265-usen",
+    "external_id": "01200-0013548265-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-05T09:34:03Z",
     "last_seen": "2026-12-06T16:41:36Z",
     "is_new": false
   },
@@ -522,133 +895,6 @@
     "is_new": false
   },
   {
-    "key": "governmentjobs||GovernmentJobs US||4543639||https://www.governmentjobs.com/jobs/4543639-0/automated-metering-infrastructure-ami-data-analyst-i-class-code-3457",
-    "title": "AUTOMATED METERING INFRASTRUCTURE (AMI) DATA ANALYST I (CLASS CODE 3457)",
-    "company": "GovernmentJobs US",
-    "location": "New Orleans, LA",
-    "department": "City of New Orleans",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/4543639-0/automated-metering-infrastructure-ami-data-analyst-i-class-code-3457",
-    "external_id": "4543639",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5559409||https://www.governmentjobs.com/jobs/5559409-0/records-and-data-analyst-2026-02830",
-    "title": "Records and Data Analyst 2026-02830",
-    "company": "GovernmentJobs US",
-    "location": "Cheyenne, WY",
-    "department": "State of Wyoming",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5559409-0/records-and-data-analyst-2026-02830",
-    "external_id": "5559409",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-25T01:33:46Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5561777||https://www.governmentjobs.com/jobs/5561777-0/data-analyst",
-    "title": "Data Analyst",
-    "company": "GovernmentJobs US",
-    "location": "78207, TX",
-    "department": "City of San Antonio",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5561777-0/data-analyst",
-    "external_id": "5561777",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-01T05:09:46Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5564192||https://www.governmentjobs.com/jobs/5564192-0/data-analyst-remote-from-anywhere-in-co",
-    "title": "Data Analyst (Remote from anywhere in CO)",
-    "company": "GovernmentJobs US",
-    "location": "Statewide, CO",
-    "department": "State of Colorado",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5564192-0/data-analyst-remote-from-anywhere-in-co",
-    "external_id": "5564192",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-01T05:09:46Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5563149||https://www.governmentjobs.com/jobs/5563149-0/financial-data-analyst",
-    "title": "Financial/ Data Analyst",
-    "company": "GovernmentJobs US",
-    "location": "8001  - Administrative Services",
-    "department": "City of Cleveland",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5563149-0/financial-data-analyst",
-    "external_id": "5563149",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-01T05:09:46Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||154146||https://www.governmentjobs.com/jobs/154146-1/snowflake-data-engineer-data-warehouse-programmer-analyst",
-    "title": "Snowflake Data Engineer (Data Warehouse Programmer-Analyst)",
-    "company": "GovernmentJobs US",
-    "location": "Orange, CA",
-    "department": "CalOptima",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/154146-1/snowflake-data-engineer-data-warehouse-programmer-analyst",
-    "external_id": "154146",
-    "matched_keywords": [
-      "data engineer",
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-01T23:44:56Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5566181||https://www.governmentjobs.com/jobs/5566181-0/administrative-specialist-iii-data-analyst-adult-education",
-    "title": "Administrative Specialist III/Data Analyst-Adult Education",
-    "company": "GovernmentJobs US",
-    "location": "Adult Education-Camden, AR",
-    "department": "Southern Arkansas University Tech",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5566181-0/administrative-specialist-iii-data-analyst-adult-education",
-    "external_id": "5566181",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-02T18:31:31Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
     "key": "governmentjobs||GovernmentJobs US||5388193||https://www.governmentjobs.com/jobs/5388193-0/institutional-research-strategic-data-analyst",
     "title": "Institutional Research Strategic Data Analyst",
     "company": "GovernmentJobs US",
@@ -663,78 +909,6 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5561348||https://www.governmentjobs.com/jobs/5561348-0/workforce-data-analyst-columbia",
-    "title": "Workforce Data Analyst - Columbia",
-    "company": "GovernmentJobs US",
-    "location": "Richland County, SC",
-    "department": "State of South Carolina",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5561348-0/workforce-data-analyst-columbia",
-    "external_id": "5561348",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-03T19:55:32Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5567253||https://www.governmentjobs.com/jobs/5567253-0/data-analyst-resource-center-grant-funded",
-    "title": "Data Analyst (Resource Center) - Grant Funded",
-    "company": "GovernmentJobs US",
-    "location": "Hampton, VA",
-    "department": "City of Hampton",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5567253-0/data-analyst-resource-center-grant-funded",
-    "external_id": "5567253",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-12-04T18:57:35Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5195111||https://www.governmentjobs.com/jobs/5195111-0/data-analyst-medicaid-fraud-belleville-26-02",
-    "title": "Data Analyst, Medicaid Fraud, Belleville, 26-02",
-    "company": "GovernmentJobs US",
-    "location": "Belleville, IL",
-    "department": "Illinois Attorney General (IL)",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5195111-0/data-analyst-medicaid-fraud-belleville-26-02",
-    "external_id": "5195111",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5546819||https://www.governmentjobs.com/jobs/5546819-0/data-reporting-analyst-special-project-worker",
-    "title": "Data Reporting Analyst (Special Project Worker)",
-    "company": "GovernmentJobs US",
-    "location": "Austin, TX",
-    "department": "Travis County",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5546819-0/data-reporting-analyst-special-project-worker",
-    "external_id": "5546819",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-10T23:38:45Z",
     "last_seen": "2026-12-06T16:41:36Z",
     "is_new": false
   },
@@ -790,180 +964,6 @@
     ],
     "first_seen": "2026-12-03T19:55:32Z",
     "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001227837306||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837306",
-    "title": "Software Engineer Java – IDE, Infrastructure and Data",
-    "company": "Advantest Careers",
-    "location": "India",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837306",
-    "external_id": "5001227837306",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-09-28T15:56:31Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001227837500||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837500",
-    "title": "Software Engineer Java – IDE, Infrastructure and Data",
-    "company": "Advantest Careers",
-    "location": "India",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001227837500",
-    "external_id": "5001227837500",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-09-28T15:56:31Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001220947200||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001220947200",
-    "title": "Global Data Analyst (m/f/d)",
-    "company": "Advantest Careers",
-    "location": "Boeblingen, Germany",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001220947200",
-    "external_id": "5001220947200",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-10-09T10:52:50Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001228833100||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001228833100",
-    "title": "Planning Analyst Intern",
-    "company": "Advantest Careers",
-    "location": "Texas, United States",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001228833100",
-    "external_id": "5001228833100",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-10-23T19:19:58Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001240049000||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240049000",
-    "title": "Data Analyst – Advanced Analytics & AI (m/f/d)",
-    "company": "Advantest Careers",
-    "location": "Boeblingen, Germany",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240049000",
-    "external_id": "5001240049000",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-11-26T20:29:55Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001233531100||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001233531100",
-    "title": "Data Platform Architect",
-    "company": "Advantest Careers",
-    "location": "Shanghai, China",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001233531100",
-    "external_id": "5001233531100",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-11-30T14:42:17Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "adp||Advantest Careers||5001240723006||https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240723006",
-    "title": "Compliance Data & System Support Intern",
-    "company": "Advantest Careers",
-    "location": "San Jose, California, United States",
-    "department": "",
-    "source_name": "Advantest Careers",
-    "source_type": "adp",
-    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001240723006",
-    "external_id": "5001240723006",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-12-02T18:31:31Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||00400-9504436549-usen||https://www.roberthalf.com/us/en/job/san-diego-ca/data-entry-clerk/00400-9504436549-usen",
-    "title": "Data Entry Clerk",
-    "company": "Robert Half",
-    "location": "San Diego, CA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/san-diego-ca/data-entry-clerk/00400-9504436549-usen",
-    "external_id": "00400-9504436549-usen",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-12-05T01:29:10Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||4775405||https://www.governmentjobs.com/jobs/4775405-0/predictive-data-analyst-emergency-appointment-homelessness",
-    "title": "PREDICTIVE DATA ANALYST / EMERGENCY APPOINTMENT HOMELESSNESS",
-    "company": "GovernmentJobs US",
-    "location": "Los Angeles County, CA",
-    "department": "County of Los Angeles",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/4775405-0/predictive-data-analyst-emergency-appointment-homelessness",
-    "external_id": "4775405",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2026-12-06T16:41:36Z",
-    "is_new": false
-  },
-  {
-    "key": "governmentjobs||GovernmentJobs US||5439786||https://www.governmentjobs.com/jobs/5439786-0/data-processing-analyst-continuous-9-21-26",
-    "title": "Data Processing Analyst (Continuous 9/21/26)",
-    "company": "GovernmentJobs US",
-    "location": "St. Thomas/ St. John, VI",
-    "department": "Government of the Virgin Islands",
-    "source_name": "GovernmentJobs US",
-    "source_type": "governmentjobs",
-    "url": "https://www.governmentjobs.com/jobs/5439786-0/data-processing-analyst-continuous-9-21-26",
-    "external_id": "5439786",
-    "matched_keywords": [
-      "analyst",
-      "data"
-    ],
-    "first_seen": "2026-09-21T22:43:17Z",
-    "last_seen": "2026-12-05T18:21:59Z",
     "is_new": false
   },
   {
@@ -22340,23 +22340,6 @@
     ],
     "first_seen": "2026-09-05T09:45:46Z",
     "last_seen": "2026-09-07T23:44:08Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||01400-0013501096-usen||https://www.roberthalf.com/us/en/job/anderson-in/health-analyst/01400-0013501096-usen",
-    "title": "Health Analyst",
-    "company": "Robert Half",
-    "location": "Anderson, IN",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/anderson-in/health-analyst/01400-0013501096-usen",
-    "external_id": "01400-0013501096-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-09-04T13:58:59Z",
-    "last_seen": "2026-09-07T21:38:04Z",
     "is_new": false
   }
 ]
