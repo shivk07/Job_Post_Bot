@@ -5,8 +5,8 @@
     "status": "healthy",
     "jobs_fetched": 7,
     "jobs_matched": 0,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 112,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 136,
     "error": null
   },
   {
@@ -15,8 +15,8 @@
     "status": "warning",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 522,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 591,
     "error": null
   },
   {
@@ -25,8 +25,8 @@
     "status": "healthy",
     "jobs_fetched": 40,
     "jobs_matched": 2,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 985,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 1026,
     "error": null
   },
   {
@@ -35,8 +35,8 @@
     "status": "failed",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 391,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 482,
     "error": "429 Client Error: Too Many Requests for url: https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs"
   },
   {
@@ -45,8 +45,8 @@
     "status": "healthy",
     "jobs_fetched": 15,
     "jobs_matched": 0,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 338,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 275,
     "error": null
   },
   {
@@ -55,8 +55,8 @@
     "status": "healthy",
     "jobs_fetched": 10,
     "jobs_matched": 0,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 62,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 92,
     "error": null
   },
   {
@@ -65,8 +65,8 @@
     "status": "healthy",
     "jobs_fetched": 40,
     "jobs_matched": 0,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 1546,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 1544,
     "error": null
   },
   {
@@ -75,8 +75,8 @@
     "status": "failed",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 73,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 77,
     "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   {
@@ -85,8 +85,8 @@
     "status": "failed",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 67,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 52,
     "error": "429 Client Error: Too Many Requests for url: https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs"
   },
   {
@@ -95,8 +95,8 @@
     "status": "failed",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 415,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 472,
     "error": "429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs"
   },
   {
@@ -105,18 +105,18 @@
     "status": "healthy",
     "jobs_fetched": 14,
     "jobs_matched": 0,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 58,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 87,
     "error": null
   },
   {
     "name": "Whatnot Careers",
     "type": "ashby",
     "status": "healthy",
-    "jobs_fetched": 126,
+    "jobs_fetched": 128,
     "jobs_matched": 8,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 228,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 354,
     "error": null
   },
   {
@@ -125,8 +125,8 @@
     "status": "healthy",
     "jobs_fetched": 30,
     "jobs_matched": 21,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 37948,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 37985,
     "error": null
   },
   {
@@ -134,19 +134,19 @@
     "type": "roberthalf",
     "status": "healthy",
     "jobs_fetched": 125,
-    "jobs_matched": 5,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 15040,
+    "jobs_matched": 12,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 15313,
     "error": null
   },
   {
     "name": "Advantest Careers",
     "type": "adp",
     "status": "healthy",
-    "jobs_fetched": 358,
+    "jobs_fetched": 355,
     "jobs_matched": 7,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 3094,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 4478,
     "error": null
   },
   {
@@ -154,9 +154,9 @@
     "type": "kpmg",
     "status": "healthy",
     "jobs_fetched": 180,
-    "jobs_matched": 9,
-    "last_scan": "2026-12-17T15:24:08Z",
-    "duration_ms": 12169,
+    "jobs_matched": 8,
+    "last_scan": "2026-12-17T19:50:51Z",
+    "duration_ms": 12699,
     "error": null
   }
 ]
