@@ -5,8 +5,8 @@
     "status": "healthy",
     "jobs_fetched": 4,
     "jobs_matched": 0,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 117,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 33,
     "error": null
   },
   {
@@ -15,8 +15,8 @@
     "status": "warning",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 530,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 317,
     "error": null
   },
   {
@@ -25,8 +25,8 @@
     "status": "healthy",
     "jobs_fetched": 40,
     "jobs_matched": 2,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 1312,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 1011,
     "error": null
   },
   {
@@ -35,19 +35,19 @@
     "status": "failed",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 590,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 323,
     "error": "429 Client Error: Too Many Requests for url: https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs"
   },
   {
     "name": "Entertime Careers",
     "type": "entertime",
-    "status": "healthy",
-    "jobs_fetched": 13,
+    "status": "failed",
+    "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 199,
-    "error": null
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 269,
+    "error": "403 Client Error: Forbidden for url: https://secure4.entertimeonline.com/ta/rest/ui/recruitment/companies/%7C6149039/job-requisitions?_=1798507258306&offset=0&size=20&lang=en-US&sort=desc"
   },
   {
     "name": "GumGum Careers",
@@ -55,8 +55,8 @@
     "status": "healthy",
     "jobs_fetched": 10,
     "jobs_matched": 0,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 84,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 33,
     "error": null
   },
   {
@@ -65,29 +65,29 @@
     "status": "healthy",
     "jobs_fetched": 40,
     "jobs_matched": 0,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 1343,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 1401,
     "error": null
   },
   {
     "name": "Intel Careers",
     "type": "workday",
-    "status": "healthy",
-    "jobs_fetched": 40,
-    "jobs_matched": 2,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 1791,
-    "error": null
+    "status": "failed",
+    "jobs_fetched": 0,
+    "jobs_matched": 0,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 49,
+    "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   {
     "name": "Thomson Reuters Careers",
     "type": "workday",
-    "status": "healthy",
-    "jobs_fetched": 40,
-    "jobs_matched": 3,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 2049,
-    "error": null
+    "status": "failed",
+    "jobs_fetched": 0,
+    "jobs_matched": 0,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 107,
+    "error": "429 Client Error: Too Many Requests for url: https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs"
   },
   {
     "name": "Accenture Careers Alt",
@@ -95,8 +95,8 @@
     "status": "failed",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 604,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 301,
     "error": "429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs"
   },
   {
@@ -105,8 +105,8 @@
     "status": "healthy",
     "jobs_fetched": 14,
     "jobs_matched": 0,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 93,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 31,
     "error": null
   },
   {
@@ -115,18 +115,18 @@
     "status": "healthy",
     "jobs_fetched": 125,
     "jobs_matched": 8,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 315,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 120,
     "error": null
   },
   {
     "name": "GovernmentJobs US",
     "type": "governmentjobs",
-    "status": "healthy",
-    "jobs_fetched": 30,
-    "jobs_matched": 23,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 36714,
+    "status": "warning",
+    "jobs_fetched": 0,
+    "jobs_matched": 0,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 30028,
     "error": null
   },
   {
@@ -134,29 +134,29 @@
     "type": "roberthalf",
     "status": "healthy",
     "jobs_fetched": 125,
-    "jobs_matched": 9,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 14912,
+    "jobs_matched": 6,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 14730,
     "error": null
   },
   {
     "name": "Advantest Careers",
     "type": "adp",
-    "status": "failed",
-    "jobs_fetched": 0,
-    "jobs_matched": 0,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 6581,
-    "error": "500 Server Error: Internal Server Error for url: https://my.adp.com/myadp_prefix/mycareer/public/staffing/v1/job-requisitions/apply-custom-filters?%24select=reqId%2CjobTitle%2CpublishedJobTitle%2CworkLevelCode%2CpostingDate%2CrequisitionLocations&%24top=100&%24skip=100&%24filter=&tz=America%2FNew_Yo..."
+    "status": "healthy",
+    "jobs_fetched": 351,
+    "jobs_matched": 6,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 5194,
+    "error": null
   },
   {
     "name": "KPMG US Careers",
     "type": "kpmg",
-    "status": "healthy",
-    "jobs_fetched": 180,
-    "jobs_matched": 7,
-    "last_scan": "2026-12-28T17:52:16Z",
-    "duration_ms": 14852,
-    "error": null
+    "status": "failed",
+    "jobs_fetched": 0,
+    "jobs_matched": 0,
+    "last_scan": "2026-12-29T01:21:29Z",
+    "duration_ms": 70,
+    "error": "Expecting value: line 1 column 1 (char 0)"
   }
 ]
