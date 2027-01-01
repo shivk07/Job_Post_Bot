@@ -5,8 +5,8 @@
     "status": "healthy",
     "jobs_fetched": 4,
     "jobs_matched": 0,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 114,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 86,
     "error": null
   },
   {
@@ -15,8 +15,8 @@
     "status": "warning",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 499,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 468,
     "error": null
   },
   {
@@ -25,8 +25,8 @@
     "status": "healthy",
     "jobs_fetched": 40,
     "jobs_matched": 2,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 1067,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 1117,
     "error": null
   },
   {
@@ -35,8 +35,8 @@
     "status": "failed",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 350,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 415,
     "error": "429 Client Error: Too Many Requests for url: https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs"
   },
   {
@@ -45,8 +45,8 @@
     "status": "healthy",
     "jobs_fetched": 13,
     "jobs_matched": 0,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 212,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 209,
     "error": null
   },
   {
@@ -55,19 +55,19 @@
     "status": "healthy",
     "jobs_fetched": 10,
     "jobs_matched": 0,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 57,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 53,
     "error": null
   },
   {
     "name": "Petco Careers",
     "type": "workday",
-    "status": "failed",
-    "jobs_fetched": 0,
+    "status": "healthy",
+    "jobs_fetched": 40,
     "jobs_matched": 0,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 67,
-    "error": "429 Client Error: Too Many Requests for url: https://petco.wd504.myworkdayjobs.com/wday/cxs/petco/External/jobs"
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 1355,
+    "error": null
   },
   {
     "name": "Intel Careers",
@@ -75,19 +75,19 @@
     "status": "failed",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 48,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 50,
     "error": "429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   {
     "name": "Thomson Reuters Careers",
     "type": "workday",
-    "status": "failed",
-    "jobs_fetched": 0,
-    "jobs_matched": 0,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 60,
-    "error": "429 Client Error: Too Many Requests for url: https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs"
+    "status": "healthy",
+    "jobs_fetched": 40,
+    "jobs_matched": 2,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 1982,
+    "error": null
   },
   {
     "name": "Accenture Careers Alt",
@@ -95,8 +95,8 @@
     "status": "failed",
     "jobs_fetched": 0,
     "jobs_matched": 0,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 2488,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 387,
     "error": "429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs"
   },
   {
@@ -105,8 +105,8 @@
     "status": "healthy",
     "jobs_fetched": 14,
     "jobs_matched": 0,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 76,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 56,
     "error": null
   },
   {
@@ -115,8 +115,8 @@
     "status": "healthy",
     "jobs_fetched": 123,
     "jobs_matched": 8,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 159,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 229,
     "error": null
   },
   {
@@ -125,8 +125,8 @@
     "status": "healthy",
     "jobs_fetched": 30,
     "jobs_matched": 24,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 38106,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 37888,
     "error": null
   },
   {
@@ -135,8 +135,8 @@
     "status": "healthy",
     "jobs_fetched": 125,
     "jobs_matched": 5,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 13923,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 15265,
     "error": null
   },
   {
@@ -145,8 +145,8 @@
     "status": "healthy",
     "jobs_fetched": 352,
     "jobs_matched": 6,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 2262,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 3502,
     "error": null
   },
   {
@@ -155,8 +155,8 @@
     "status": "healthy",
     "jobs_fetched": 180,
     "jobs_matched": 6,
-    "last_scan": "2026-12-31T23:47:39Z",
-    "duration_ms": 10634,
+    "last_scan": "2027-01-01T04:04:54Z",
+    "duration_ms": 11540,
     "error": null
   }
 ]
