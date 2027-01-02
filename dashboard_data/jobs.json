@@ -13,7 +13,7 @@
       "machine learning"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -30,7 +30,7 @@
       "machine learning"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -47,7 +47,7 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -64,7 +64,7 @@
       "data"
     ],
     "first_seen": "2026-08-07T01:13:02Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -81,7 +81,7 @@
       "machine learning"
     ],
     "first_seen": "2026-09-08T21:22:44Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -98,7 +98,7 @@
       "machine learning"
     ],
     "first_seen": "2026-09-17T15:01:38Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -116,7 +116,7 @@
       "data"
     ],
     "first_seen": "2026-10-14T22:27:48Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -133,7 +133,7 @@
       "machine learning"
     ],
     "first_seen": "2026-12-01T05:09:46Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -150,7 +150,7 @@
       "analyst"
     ],
     "first_seen": "2026-09-27T20:26:04Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -167,7 +167,7 @@
       "analyst"
     ],
     "first_seen": "2026-12-05T09:34:03Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -184,7 +184,7 @@
       "data"
     ],
     "first_seen": "2026-09-28T15:56:31Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -201,7 +201,7 @@
       "data"
     ],
     "first_seen": "2026-09-28T15:56:31Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -219,7 +219,7 @@
       "data"
     ],
     "first_seen": "2026-10-09T10:52:50Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -237,7 +237,7 @@
       "data"
     ],
     "first_seen": "2026-11-26T20:29:55Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -254,7 +254,7 @@
       "data"
     ],
     "first_seen": "2026-12-02T18:31:31Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -271,7 +271,143 @@
       "ai engineer"
     ],
     "first_seen": "2026-12-07T14:36:01Z",
-    "last_seen": "2027-01-02T07:57:58Z",
+    "last_seen": "2027-01-02T15:00:43Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||02310-0013563900-usen||https://www.roberthalf.com/us/en/job/eagan-mn/business-systems-analyst-iii-us/02310-0013563900-usen",
+    "title": "Business Systems Analyst III (US)",
+    "company": "Robert Half",
+    "location": "Eagan, MN",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/eagan-mn/business-systems-analyst-iii-us/02310-0013563900-usen",
+    "external_id": "02310-0013563900-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2027-01-01T12:37:43Z",
+    "last_seen": "2027-01-02T15:00:43Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||03720-0013550082-usen||https://www.roberthalf.com/us/en/job/philadelphia-pa/desktop-support-analyst/03720-0013550082-usen",
+    "title": "Desktop Support Analyst",
+    "company": "Robert Half",
+    "location": "Philadelphia, PA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/philadelphia-pa/desktop-support-analyst/03720-0013550082-usen",
+    "external_id": "03720-0013550082-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2027-01-01T12:37:43Z",
+    "last_seen": "2027-01-02T15:00:43Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||03720-0013550079-usen||https://www.roberthalf.com/us/en/job/philadelphia-pa/desktop-support-analyst/03720-0013550079-usen",
+    "title": "Desktop Support Analyst",
+    "company": "Robert Half",
+    "location": "Philadelphia, PA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/philadelphia-pa/desktop-support-analyst/03720-0013550079-usen",
+    "external_id": "03720-0013550079-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2027-01-01T12:37:43Z",
+    "last_seen": "2027-01-02T15:00:43Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||01340-0013538717-usen||https://www.roberthalf.com/us/en/job/harvey-il/jde-business-analyst/01340-0013538717-usen",
+    "title": "JDE Business Analyst",
+    "company": "Robert Half",
+    "location": "Harvey, IL",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/harvey-il/jde-business-analyst/01340-0013538717-usen",
+    "external_id": "01340-0013538717-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2027-01-01T12:37:43Z",
+    "last_seen": "2027-01-02T15:00:43Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||03700-9504445613-usen||https://www.roberthalf.com/us/en/job/harrisburg-pa/data-entry-scanner/03700-9504445613-usen",
+    "title": "Data Entry Scanner",
+    "company": "Robert Half",
+    "location": "Harrisburg, PA",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/harrisburg-pa/data-entry-scanner/03700-9504445613-usen",
+    "external_id": "03700-9504445613-usen",
+    "matched_keywords": [
+      "data"
+    ],
+    "first_seen": "2027-01-01T20:26:32Z",
+    "last_seen": "2027-01-02T15:00:43Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||04030-0013555041-usen||https://www.roberthalf.com/us/en/job/irving-tx/investor-relations-analyst/04030-0013555041-usen",
+    "title": "Investor Relations Analyst",
+    "company": "Robert Half",
+    "location": "Irving, TX",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/irving-tx/investor-relations-analyst/04030-0013555041-usen",
+    "external_id": "04030-0013555041-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2027-01-01T20:26:32Z",
+    "last_seen": "2027-01-02T15:00:43Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||04030-0013525760-usen||https://www.roberthalf.com/us/en/job/arlington-tx/financial-analyst/04030-0013525760-usen",
+    "title": "Financial Analyst",
+    "company": "Robert Half",
+    "location": "Arlington, TX",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/arlington-tx/financial-analyst/04030-0013525760-usen",
+    "external_id": "04030-0013525760-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2027-01-01T20:26:32Z",
+    "last_seen": "2027-01-02T15:00:43Z",
+    "is_new": false
+  },
+  {
+    "key": "roberthalf||Robert Half||04030-0013517548-usen||https://www.roberthalf.com/us/en/job/arlington-tx/financial-analyst/04030-0013517548-usen",
+    "title": "Financial Analyst",
+    "company": "Robert Half",
+    "location": "Arlington, TX",
+    "department": "",
+    "source_name": "Robert Half",
+    "source_type": "roberthalf",
+    "url": "https://www.roberthalf.com/us/en/job/arlington-tx/financial-analyst/04030-0013517548-usen",
+    "external_id": "04030-0013517548-usen",
+    "matched_keywords": [
+      "analyst"
+    ],
+    "first_seen": "2027-01-01T20:26:32Z",
+    "last_seen": "2027-01-02T15:00:43Z",
     "is_new": false
   },
   {
@@ -786,142 +922,6 @@
       "data"
     ],
     "first_seen": "2026-09-20T19:46:17Z",
-    "last_seen": "2027-01-02T07:57:58Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||02310-0013563900-usen||https://www.roberthalf.com/us/en/job/eagan-mn/business-systems-analyst-iii-us/02310-0013563900-usen",
-    "title": "Business Systems Analyst III (US)",
-    "company": "Robert Half",
-    "location": "Eagan, MN",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/eagan-mn/business-systems-analyst-iii-us/02310-0013563900-usen",
-    "external_id": "02310-0013563900-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2027-01-01T12:37:43Z",
-    "last_seen": "2027-01-02T07:57:58Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||03720-0013550082-usen||https://www.roberthalf.com/us/en/job/philadelphia-pa/desktop-support-analyst/03720-0013550082-usen",
-    "title": "Desktop Support Analyst",
-    "company": "Robert Half",
-    "location": "Philadelphia, PA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/philadelphia-pa/desktop-support-analyst/03720-0013550082-usen",
-    "external_id": "03720-0013550082-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2027-01-01T12:37:43Z",
-    "last_seen": "2027-01-02T07:57:58Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||03720-0013550079-usen||https://www.roberthalf.com/us/en/job/philadelphia-pa/desktop-support-analyst/03720-0013550079-usen",
-    "title": "Desktop Support Analyst",
-    "company": "Robert Half",
-    "location": "Philadelphia, PA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/philadelphia-pa/desktop-support-analyst/03720-0013550079-usen",
-    "external_id": "03720-0013550079-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2027-01-01T12:37:43Z",
-    "last_seen": "2027-01-02T07:57:58Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||01340-0013538717-usen||https://www.roberthalf.com/us/en/job/harvey-il/jde-business-analyst/01340-0013538717-usen",
-    "title": "JDE Business Analyst",
-    "company": "Robert Half",
-    "location": "Harvey, IL",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/harvey-il/jde-business-analyst/01340-0013538717-usen",
-    "external_id": "01340-0013538717-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2027-01-01T12:37:43Z",
-    "last_seen": "2027-01-02T07:57:58Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||03700-9504445613-usen||https://www.roberthalf.com/us/en/job/harrisburg-pa/data-entry-scanner/03700-9504445613-usen",
-    "title": "Data Entry Scanner",
-    "company": "Robert Half",
-    "location": "Harrisburg, PA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/harrisburg-pa/data-entry-scanner/03700-9504445613-usen",
-    "external_id": "03700-9504445613-usen",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2027-01-01T20:26:32Z",
-    "last_seen": "2027-01-02T07:57:58Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||04030-0013555041-usen||https://www.roberthalf.com/us/en/job/irving-tx/investor-relations-analyst/04030-0013555041-usen",
-    "title": "Investor Relations Analyst",
-    "company": "Robert Half",
-    "location": "Irving, TX",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/irving-tx/investor-relations-analyst/04030-0013555041-usen",
-    "external_id": "04030-0013555041-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2027-01-01T20:26:32Z",
-    "last_seen": "2027-01-02T07:57:58Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||04030-0013525760-usen||https://www.roberthalf.com/us/en/job/arlington-tx/financial-analyst/04030-0013525760-usen",
-    "title": "Financial Analyst",
-    "company": "Robert Half",
-    "location": "Arlington, TX",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/arlington-tx/financial-analyst/04030-0013525760-usen",
-    "external_id": "04030-0013525760-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2027-01-01T20:26:32Z",
-    "last_seen": "2027-01-02T07:57:58Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||04030-0013517548-usen||https://www.roberthalf.com/us/en/job/arlington-tx/financial-analyst/04030-0013517548-usen",
-    "title": "Financial Analyst",
-    "company": "Robert Half",
-    "location": "Arlington, TX",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/arlington-tx/financial-analyst/04030-0013517548-usen",
-    "external_id": "04030-0013517548-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2027-01-01T20:26:32Z",
     "last_seen": "2027-01-02T07:57:58Z",
     "is_new": false
   },
@@ -20048,58 +20048,6 @@
     ],
     "first_seen": "2026-10-04T23:58:02Z",
     "last_seen": "2026-10-04T23:58:02Z",
-    "is_new": true
-  },
-  {
-    "key": "roberthalf||Robert Half||02610-0013515762-usen||https://www.roberthalf.com/us/en/job/portsmouth-nh/data-entry-clerk/02610-0013515762-usen",
-    "title": "Data Entry Clerk",
-    "company": "Robert Half",
-    "location": "Portsmouth, NH",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/portsmouth-nh/data-entry-clerk/02610-0013515762-usen",
-    "external_id": "02610-0013515762-usen",
-    "matched_keywords": [
-      "data"
-    ],
-    "first_seen": "2026-10-03T08:12:32Z",
-    "last_seen": "2026-10-04T14:09:04Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||00900-9504405226-usen||https://www.roberthalf.com/us/en/job/atlanta-ga/data-engineer/00900-9504405226-usen",
-    "title": "Data Engineer",
-    "company": "Robert Half",
-    "location": "Atlanta, GA",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/atlanta-ga/data-engineer/00900-9504405226-usen",
-    "external_id": "00900-9504405226-usen",
-    "matched_keywords": [
-      "data engineer",
-      "data"
-    ],
-    "first_seen": "2026-10-03T08:12:32Z",
-    "last_seen": "2026-10-04T08:20:50Z",
-    "is_new": false
-  },
-  {
-    "key": "roberthalf||Robert Half||02760-0013498416-usen||https://www.roberthalf.com/us/en/job/cranbury-nj/ar-analyst/02760-0013498416-usen",
-    "title": "AR Analyst",
-    "company": "Robert Half",
-    "location": "Cranbury, NJ",
-    "department": "",
-    "source_name": "Robert Half",
-    "source_type": "roberthalf",
-    "url": "https://www.roberthalf.com/us/en/job/cranbury-nj/ar-analyst/02760-0013498416-usen",
-    "external_id": "02760-0013498416-usen",
-    "matched_keywords": [
-      "analyst"
-    ],
-    "first_seen": "2026-10-04T08:20:50Z",
-    "last_seen": "2026-10-04T08:20:50Z",
     "is_new": true
   }
 ]
